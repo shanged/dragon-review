@@ -1,0 +1,36 @@
+{
+  "source": "Riot League client files mirrored by CommunityDragon",
+  "typography_reference": "https://www.leagueoflegends.com/en-us/league-of-legends-downloads/",
+  "files": [
+    {
+      "file": "beaufortforlol-bold.otf",
+      "url": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-typekit/global/default/fonts/beaufort/beaufortforlol-bold.otf",
+      "sha256": "66d440d5621c6ba4711062a404233ead38a6546f18f4ea1a1aaa7ccdd5e03d29",
+      "bytes": 77588
+    },
+    {
+      "file": "beaufortforlol-regular.otf",
+      "url": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-typekit/global/default/fonts/beaufort/beaufortforlol-regular.otf",
+      "sha256": "2bcaf620e4574f0e8cacfacb44b823b31c10805f77f301197577e8309e3e2141",
+      "bytes": 74412
+    },
+    {
+      "file": "spiegel-bold.otf",
+      "url": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-typekit/global/default/fonts/spiegel/spiegel-bold.otf",
+      "sha256": "ee1921470fb593ad26a554eddf53820b17b97bd07f7a0fd28c1ca31f2125a878",
+      "bytes": 132676
+    },
+    {
+      "file": "spiegel-regular.otf",
+      "url": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-typekit/global/default/fonts/spiegel/spiegel-regular.otf",
+      "sha256": "5045fb9071d990381ab82ffebc71fab1e86cc01b0a78597e7ec776192c0ec427",
+      "bytes": 129956
+    },
+    {
+      "file": "spiegel-semibold.otf",
+      "url": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-typekit/global/default/fonts/spiegel/spiegel-semibold.otf",
+      "sha256": "442568c66aaa4abdba0159fc7868518e5668d48deb6f40fd1372f95a82c14576",
+      "bytes": 131192
+    }
+  ]
+}

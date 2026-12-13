@@ -1,0 +1,66 @@
+{
+  "collection_note": "Recent development cohort only. Reserve games played December 4 onward for a future frozen final-test protocol; do not inspect their outcomes now.",
+  "data_role": "development_expansion",
+  "end_time": 1796256000,
+  "feature_groups": [
+    "economy",
+    "context",
+    "positioning",
+    "availability",
+    "jungler"
+  ],
+  "feature_note": "Jungler means sole Smite loadout user; no post-game role inference. Only snapshot XP and level plus identity masks; no estimated Smite damage or cooldown.",
+  "label_status": "provisional_agent_review",
+  "map_id": 11,
+  "matches_per_seed": 25,
+  "max_data_bytes": 2400000000,
+  "minimum_request_interval_seconds": 1.3,
+  "platform": "na1",
+  "quarantined_matches": {
+    "NA1_5685114674": "Explicit killerTeamId exists but killerId=0 prevents independent roster-based credit confirmation; excluded pending human review.",
+    "NA1_5689463890": "Explicit killerTeamId exists but killerId=0 prevents independent roster-based credit confirmation; excluded pending human review."
+  },
+  "queue_id": 420,
+  "routing": "americas",
+  "rules": {
+    "allowed_patch_prefixes": [
+      "16.23"
+    ],
+    "first_spawn_ms": 300000,
+    "horizon_ms": 120000,
+    "max_snapshot_age_ms": 60000,
+    "near_pit_radius": 2500,
+    "pit_x": 9866,
+    "pit_y": 4414,
+    "respawn_ms": 300000,
+    "soul_dragon_count": 4,
+    "verification_note": "Provisionally accepted for development only: results/annotation-review-expanded-16.23-v1/review.json; 48 agent-inspected traces, zero independent label disagreements on 4,062 eligible opportunities among nonquarantined matches. Riot 26.23 patch notes reviewed; no ranked dragon timing change identified relative to prior documented assumptions. Two killerId=0 matches quarantined; human review and exact spawn observations not claimed. No final-test release.",
+    "verified": true,
+    "version": "sr-16.23-development-v1"
+  },
+  "seed_sampling": {
+    "activity_end_time": 1796256000,
+    "activity_start_time": 1795046400,
+    "division": "II",
+    "max_activity_checks_per_tier": 60,
+    "minimum_recent_matches": 3,
+    "page": 1,
+    "per_tier": 6,
+    "random_seed": 441,
+    "tiers": [
+      "IRON",
+      "BRONZE",
+      "SILVER",
+      "GOLD",
+      "PLATINUM",
+      "EMERALD",
+      "DIAMOND",
+      "MASTER",
+      "GRANDMASTER",
+      "CHALLENGER"
+    ]
+  },
+  "show_progress": true,
+  "start_time": 1795046400,
+  "target_matches": 1250
+}

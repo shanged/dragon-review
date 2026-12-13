@@ -1,0 +1,63 @@
+{
+  "feature_sets": {
+    "economy_context_jungler": {
+      "exclude_columns": [],
+      "groups": [
+        "economy",
+        "context",
+        "jungler"
+      ]
+    },
+    "setup_jungler": {
+      "exclude_columns": [],
+      "groups": [
+        "economy",
+        "context",
+        "positioning",
+        "availability",
+        "jungler"
+      ]
+    }
+  },
+  "forest": {
+    "class_weight": [
+      null,
+      "balanced"
+    ],
+    "max_depth": [
+      8,
+      16,
+      null
+    ],
+    "min_samples_leaf": [
+      2,
+      10
+    ],
+    "n_estimators": [
+      300
+    ]
+  },
+  "knn": {
+    "n_neighbors": [
+      5,
+      15,
+      31
+    ],
+    "weights": [
+      "uniform",
+      "distance"
+    ]
+  },
+  "logistic": {
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "seed": 441
+}

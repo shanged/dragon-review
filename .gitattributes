@@ -1,0 +1,2 @@
+# Preserve exact bytes for the frozen source/config/model integrity checks.
+* -text

@@ -1,0 +1,3219 @@
+{
+  "cases": [
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-01",
+      "duration_ms": 2138000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 333446,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 770933,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1099142,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1419154,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1755529,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 2077836,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2138346,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 2175529,
+      "match_id": "NA1_5686300401",
+      "model_row_present": false,
+      "observed_end_ms": 2138000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 14975,
+      "snapshot_ms": 2040554,
+      "source_sha256": "ebd07fd0f911fa2da31f9c88291aaaefa0c4314e49de09178d9013f97703e2a8",
+      "spawn_index": 6,
+      "spawn_ms": 2055529
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-02",
+      "duration_ms": 2090000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 683602,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1022956,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1333043,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1648252,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 2029679,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2090969,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1442956,
+      "match_id": "NA1_5689997054",
+      "model_row_present": true,
+      "observed_end_ms": 2090000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 2696,
+      "snapshot_ms": 1320260,
+      "source_sha256": "180fc1a02c5ca1b1520777f0fcd632ad4092a133a1d6c4a82df4bbe5ca0d5656",
+      "spawn_index": 3,
+      "spawn_ms": 1322956
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-03",
+      "duration_ms": 2084000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 350396,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 769213,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1113132,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1532701,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1883581,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2084426,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1952701,
+      "match_id": "NA1_5687616913",
+      "model_row_present": true,
+      "observed_end_ms": 2084000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 32215,
+      "snapshot_ms": 1800486,
+      "source_sha256": "843351aad3fe8332077965d1fb16f864885721e598e7a2f6e280fa81ba7e7ef0",
+      "spawn_index": 5,
+      "spawn_ms": 1832701
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-04",
+      "duration_ms": 1711000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 418567,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 901753,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1226042,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1552632,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1711216,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5690550724",
+      "model_row_present": true,
+      "observed_end_ms": 1711000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59929,
+      "snapshot_ms": 240071,
+      "source_sha256": "5396a1bf11f5f31b3de18fe82793f33bc1ac7bd13cb441fe2dd432d3862e65c0",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-05",
+      "duration_ms": 1908000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 377826,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 4,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 732195,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1090530,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1403782,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 4,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1734500,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1908909,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5686521170",
+      "model_row_present": true,
+      "observed_end_ms": 1908000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59928,
+      "snapshot_ms": 240072,
+      "source_sha256": "5dc7f1ebe92f15aa01596a5eb94be77301e2b76893677ef13e074649550b0e95",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-06",
+      "duration_ms": 426000,
+      "events": [
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 426339,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5689199626",
+      "model_row_present": true,
+      "observed_end_ms": 426000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59941,
+      "snapshot_ms": 240059,
+      "source_sha256": "501c4094a8089e18425e69773f4c6fd54c69322c6d7865125c18fa5e361b9074",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-07",
+      "duration_ms": 1454000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 386739,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 710932,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1023736,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1454974,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1443736,
+      "match_id": "NA1_5684267682",
+      "model_row_present": true,
+      "observed_end_ms": 1454000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.6595",
+      "snapshot_age_ms": 3301,
+      "snapshot_ms": 1320435,
+      "source_sha256": "704aeb5166db721c3a3096162875a2efe330da07c10312da795760ac0f70e8e3",
+      "spawn_index": 4,
+      "spawn_ms": 1323736
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-08",
+      "duration_ms": 439000,
+      "events": [
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 439086,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5682653286",
+      "model_row_present": true,
+      "observed_end_ms": 439000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.839.9929",
+      "snapshot_age_ms": 59894,
+      "snapshot_ms": 240106,
+      "source_sha256": "a5831756458ae2f1e58b83d370d4a72c7b5ed37f0ea3d67d340c2be95fde7b12",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-09",
+      "duration_ms": 1791000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 358381,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 704170,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1026784,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1425871,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1791096,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1124170,
+      "match_id": "NA1_5685600122",
+      "model_row_present": true,
+      "observed_end_ms": 1791000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.3489",
+      "snapshot_age_ms": 43959,
+      "snapshot_ms": 960211,
+      "source_sha256": "787beefc9d784e3cf70b2660ed9e269739547742eff1795ced51b56321fb1eb3",
+      "spawn_index": 3,
+      "spawn_ms": 1004170
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-10",
+      "duration_ms": 1860000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 357689,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 679267,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 991035,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1374833,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1720401,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1860744,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1411035,
+      "match_id": "NA1_5683995897",
+      "model_row_present": true,
+      "observed_end_ms": 1860000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.6595",
+      "snapshot_age_ms": 30704,
+      "snapshot_ms": 1260331,
+      "source_sha256": "d04eef76429770ce1d762e9ddc4f5af52a13697a675b1435643aa686f371886f",
+      "spawn_index": 4,
+      "spawn_ms": 1291035
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-11",
+      "duration_ms": 1664000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 584274,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 918658,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1254246,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1585663,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1664424,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5688164618",
+      "model_row_present": true,
+      "observed_end_ms": 1664000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59920,
+      "snapshot_ms": 240080,
+      "source_sha256": "707d376e09ce424d50c0f1d9ec53d1c143c465ca4e92183b5fa03eed25496fe2",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-12",
+      "duration_ms": 2115000,
+      "events": [
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 384420,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 731509,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1043853,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1411198,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1718242,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 2027944,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2115565,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5689421431",
+      "model_row_present": true,
+      "observed_end_ms": 2115000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59946,
+      "snapshot_ms": 240054,
+      "source_sha256": "4c2428cc8d1fcf958564230404d848a813d27064b8840160b17ef718d39953c5",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-13",
+      "duration_ms": 1418000,
+      "events": [
+        {
+          "killerId": 5,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 494664,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 855870,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1231592,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1418772,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5683041294",
+      "model_row_present": true,
+      "observed_end_ms": 1418000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.839.9929",
+      "snapshot_age_ms": 59954,
+      "snapshot_ms": 240046,
+      "source_sha256": "d9191a865a3baebacfe267a7b43ef8acebf8ed1c168956413a387dfee4d91547",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-14",
+      "duration_ms": 2467000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 364014,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 702140,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1041048,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1368015,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1693471,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 2013795,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 3,
+          "killerTeamId": 100,
+          "monsterSubType": "ELDER_DRAGON",
+          "timestamp": 2424497,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2467966,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 2113471,
+      "match_id": "NA1_5686429397",
+      "model_row_present": true,
+      "observed_end_ms": 2467000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 12930,
+      "snapshot_ms": 1980541,
+      "source_sha256": "47041b9d9f6c1dfd8305cff829e0e8f9d9fe9797c0e3d9fb3d0f011fc0183d80",
+      "spawn_index": 6,
+      "spawn_ms": 1993471
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-15",
+      "duration_ms": 2105000,
+      "events": [
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 364150,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 769180,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1096976,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1425252,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1756235,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2105779,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5687770560",
+      "model_row_present": true,
+      "observed_end_ms": 2105000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59923,
+      "snapshot_ms": 240077,
+      "source_sha256": "a1b5c10f80bb6444ee8f8561f8238c4d2c06a81bb2f5e252507ca4e1010b207b",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-16",
+      "duration_ms": 1138000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 565880,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 895397,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1138721,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 985880,
+      "match_id": "NA1_5690364582",
+      "model_row_present": true,
+      "observed_end_ms": 1138000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 25601,
+      "snapshot_ms": 840279,
+      "source_sha256": "516fdfef1af80b9c783d1f784aca77929bafa37a35a578ff5a2a0a6ad8f59c78",
+      "spawn_index": 2,
+      "spawn_ms": 865880
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-17",
+      "duration_ms": 1453000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 379852,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 773109,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1089767,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1453104,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5689827882",
+      "model_row_present": true,
+      "observed_end_ms": 1453000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59896,
+      "snapshot_ms": 240104,
+      "source_sha256": "6113d376b84de4d487e10b6343f49e2dc297dd9b3dc77f298bd2706bd1ba2136",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-18",
+      "duration_ms": 2264000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 370107,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 728575,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1060095,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1380919,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 1,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1700867,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 1,
+          "killerTeamId": 100,
+          "monsterSubType": "ELDER_DRAGON",
+          "timestamp": 2089514,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2264524,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1480095,
+      "match_id": "NA1_5683185484",
+      "model_row_present": true,
+      "observed_end_ms": 2264000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.5218",
+      "snapshot_age_ms": 39780,
+      "snapshot_ms": 1320315,
+      "source_sha256": "da718ab7f621edd0b4b8e60ea0bffcddc4785f7a7799d32c0493498e641bc10f",
+      "spawn_index": 4,
+      "spawn_ms": 1360095
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-19",
+      "duration_ms": 583000,
+      "events": [
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 583531,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5688161991",
+      "model_row_present": true,
+      "observed_end_ms": 583000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59932,
+      "snapshot_ms": 240068,
+      "source_sha256": "e8e8bfb3f856a05dca9f13611982de2cb110a579df56bc477b7ff5f60d69ca6b",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-20",
+      "duration_ms": 1823000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 517236,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 838962,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1157407,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1480945,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1823320,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5687454376",
+      "model_row_present": true,
+      "observed_end_ms": 1823000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59916,
+      "snapshot_ms": 240084,
+      "source_sha256": "96bba6b82a09fba12cc6c8bdf74e95e1fb77997eadcc3f04f16f653c73b5fbe3",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-21",
+      "duration_ms": 1604000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 340579,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 660297,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 984069,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1317097,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1604193,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "Pre-spawn snapshot too old",
+      "horizon_end_ms": 1080297,
+      "match_id": "NA1_5690570998",
+      "model_row_present": false,
+      "observed_end_ms": 1604000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 60026,
+      "snapshot_ms": 900271,
+      "source_sha256": "375bc84edaa3f79b0b49449bf464652495f2f5abea3f3272d8588fa999bac563",
+      "spawn_index": 3,
+      "spawn_ms": 960297
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-22",
+      "duration_ms": 1851000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 342879,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 809937,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1175861,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1557362,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1851685,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 762879,
+      "match_id": "NA1_5685009840",
+      "model_row_present": true,
+      "observed_end_ms": 1851000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.6595",
+      "snapshot_age_ms": 42737,
+      "snapshot_ms": 600142,
+      "source_sha256": "fe9e5a3df1a705f9d31615169f0394265eecc88069e76cb31bba016b05d0b602",
+      "spawn_index": 2,
+      "spawn_ms": 642879
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-23",
+      "duration_ms": 2079000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 594954,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 920764,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1268910,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1589748,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1907052,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2079575,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1014954,
+      "match_id": "NA1_5688565782",
+      "model_row_present": true,
+      "observed_end_ms": 2079000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 54677,
+      "snapshot_ms": 840277,
+      "source_sha256": "05008d657f39c3290ff3f35337febbd990058202ba193e39b702f3cd131c0811",
+      "spawn_index": 2,
+      "spawn_ms": 894954
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-24",
+      "duration_ms": 1868000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 393073,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 708036,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1036333,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 3,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1398250,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1796701,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1868648,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1818250,
+      "match_id": "NA1_5689239349",
+      "model_row_present": true,
+      "observed_end_ms": 1868000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 17699,
+      "snapshot_ms": 1680551,
+      "source_sha256": "ef4806c7a686403c2705b4132ff73457d13ed78fd2e63c74974642d2317efccc",
+      "spawn_index": 5,
+      "spawn_ms": 1698250
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-25",
+      "duration_ms": 1903000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 620430,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 960593,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1289409,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1632034,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1903442,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1709409,
+      "match_id": "NA1_5687915568",
+      "model_row_present": true,
+      "observed_end_ms": 1903000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 28965,
+      "snapshot_ms": 1560444,
+      "source_sha256": "71212569fa65910f5e524df1d2bde5fdb7ea730527910a0b387656be211f570a",
+      "spawn_index": 4,
+      "spawn_ms": 1589409
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-26",
+      "duration_ms": 934000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 363949,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 764846,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 934528,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5690004088",
+      "model_row_present": true,
+      "observed_end_ms": 934000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59920,
+      "snapshot_ms": 240080,
+      "source_sha256": "2d675f3bf35e7b605ce005a00c502ef2e189d6a0572233f2ee6813606dfbb2d1",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-27",
+      "duration_ms": 1587000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 531380,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1115610,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1438049,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1587439,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 951380,
+      "match_id": "NA1_5687772823",
+      "model_row_present": true,
+      "observed_end_ms": 1587000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 51196,
+      "snapshot_ms": 780184,
+      "source_sha256": "7feecd2e45ca17cf169b163a819c7769ece165393e086edd6e2c3f41ab452686",
+      "spawn_index": 2,
+      "spawn_ms": 831380
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-28",
+      "duration_ms": 1602000,
+      "events": [
+        {
+          "killerId": 5,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 525451,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 857131,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1173277,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1500759,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1602761,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 945451,
+      "match_id": "NA1_5688044541",
+      "model_row_present": true,
+      "observed_end_ms": 1602000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 45167,
+      "snapshot_ms": 780284,
+      "source_sha256": "5cec962ef01ed16e01bbc0a4debdc45de72b409079c2a34961427e58813f0c35",
+      "spawn_index": 2,
+      "spawn_ms": 825451
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-29",
+      "duration_ms": 1143000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 359585,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 732478,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1127177,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1143252,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 1152478,
+      "match_id": "NA1_5687612615",
+      "model_row_present": false,
+      "observed_end_ms": 1143000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 12199,
+      "snapshot_ms": 1020279,
+      "source_sha256": "69d476ce466261c4544f5c3ae98a34c3424e7a595eb03cb4188234af8aa60500",
+      "spawn_index": 3,
+      "spawn_ms": 1032478
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-30",
+      "duration_ms": 1779000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 529288,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 990211,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1335493,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1779824,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1755493,
+      "match_id": "NA1_5690040457",
+      "model_row_present": true,
+      "observed_end_ms": 1779000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 14939,
+      "snapshot_ms": 1620554,
+      "source_sha256": "af905245e4d1d993a90156199e11ecd01791e8e140809bfc570067500c0c0078",
+      "spawn_index": 4,
+      "spawn_ms": 1635493
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-31",
+      "duration_ms": 2217000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 391478,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 731717,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1184004,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1530068,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1844743,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 2174442,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2217545,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5682897282",
+      "model_row_present": true,
+      "observed_end_ms": 2217000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.839.9929",
+      "snapshot_age_ms": 59933,
+      "snapshot_ms": 240067,
+      "source_sha256": "126ffee0b621111bb81ac584bbcdde3f963d9bb1db8e22cf099253d3b878f72e",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-32",
+      "duration_ms": 1441000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 339001,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 695226,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1018846,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1332158,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1441599,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 759001,
+      "match_id": "NA1_5686778451",
+      "model_row_present": true,
+      "observed_end_ms": 1441000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 38840,
+      "snapshot_ms": 600161,
+      "source_sha256": "a2af701b098ceff22ab240dcc1f50d898430de94adfc4697442794fff3ded170",
+      "spawn_index": 2,
+      "spawn_ms": 639001
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-33",
+      "duration_ms": 1110000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 439412,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 770351,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1110505,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5685688736",
+      "model_row_present": true,
+      "observed_end_ms": 1110000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.3489",
+      "snapshot_age_ms": 59924,
+      "snapshot_ms": 240076,
+      "source_sha256": "2cf9f8bca994b5746ca8575c1801f4d695c5870c91864cc8d6f5f6328c45be10",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-34",
+      "duration_ms": 1897000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 570705,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 995845,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1313109,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1622945,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1897950,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5687843552",
+      "model_row_present": true,
+      "observed_end_ms": 1897000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59945,
+      "snapshot_ms": 240055,
+      "source_sha256": "1b08da0f340ca2a06c7e471717b363deb67e8e7f3851722d0bc865f7d3eff3ce",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-35",
+      "duration_ms": 1286000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 569709,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 1,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 897145,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1207424,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1286512,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 1317145,
+      "match_id": "NA1_5688951824",
+      "model_row_present": false,
+      "observed_end_ms": 1286000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 56791,
+      "snapshot_ms": 1140354,
+      "source_sha256": "70648edfe9f71e387e7860e35a72befea768cabd42c1fbbf8afbb68468da9cba",
+      "spawn_index": 3,
+      "spawn_ms": 1197145
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-36",
+      "duration_ms": 1314000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 371226,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 707007,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1030419,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1314381,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5685630080",
+      "model_row_present": true,
+      "observed_end_ms": 1314000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.3489",
+      "snapshot_age_ms": 59905,
+      "snapshot_ms": 240095,
+      "source_sha256": "b1b10ee08914b95a129774d435ef2fc4f971a5e24208fd887bea1bc962e7fd8e",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-37",
+      "duration_ms": 2034000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 382594,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 831649,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1356952,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1675812,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 2003927,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2034133,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 802594,
+      "match_id": "NA1_5687408755",
+      "model_row_present": true,
+      "observed_end_ms": 2034000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 22373,
+      "snapshot_ms": 660221,
+      "source_sha256": "e114aca7489820a1d46ff1e21f7fe6d9a6bfaf5b1058e014e0e1e9394704db8f",
+      "spawn_index": 2,
+      "spawn_ms": 682594
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-38",
+      "duration_ms": 2115000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 684527,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 1017176,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1364831,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1736324,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 2080468,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2115870,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5688111591",
+      "model_row_present": true,
+      "observed_end_ms": 2115000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59967,
+      "snapshot_ms": 240033,
+      "source_sha256": "49e694983cea36397a427b0ad4a54fa609b1c0e528bac567324d1c7c0b373b45",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "blue",
+      "case_id": "case-39",
+      "duration_ms": 1975000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 332958,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 648880,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 963596,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1279789,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1619014,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1940006,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1975990,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5688856997",
+      "model_row_present": true,
+      "observed_end_ms": 1975000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59967,
+      "snapshot_ms": 240033,
+      "source_sha256": "e185d3995f7e144e2a3a87853d7606f20f66315d4c1a5ded81a67e6f3ea5a320",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-40",
+      "duration_ms": 1877000,
+      "events": [
+        {
+          "killerId": 4,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 351597,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 724321,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1119500,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 1,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1488740,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1814604,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1877486,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 1908740,
+      "match_id": "NA1_5689772427",
+      "model_row_present": false,
+      "observed_end_ms": 1877000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 48250,
+      "snapshot_ms": 1740490,
+      "source_sha256": "c1558001a513d02cfbd908bbde76d0ec5ba77a7b3cb6689cabcdfcedce59bb35",
+      "spawn_index": 5,
+      "spawn_ms": 1788740
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-41",
+      "duration_ms": 1531000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 447682,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 769716,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1098815,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1459038,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1531657,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 867682,
+      "match_id": "NA1_5687538015",
+      "model_row_present": true,
+      "observed_end_ms": 1531000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 27453,
+      "snapshot_ms": 720229,
+      "source_sha256": "5dac6a45c73011328bd015b8fb41d350607ddd4f6ff2a104fe891c035e58f14f",
+      "spawn_index": 2,
+      "spawn_ms": 747682
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-42",
+      "duration_ms": 1536000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 369182,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 3,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 781084,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1110627,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1435107,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1536124,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5682966375",
+      "model_row_present": true,
+      "observed_end_ms": 1536000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.839.9929",
+      "snapshot_age_ms": 59932,
+      "snapshot_ms": 240068,
+      "source_sha256": "2a4f84dac72ec7e6473283e27ecf4fffb284b0d8d9617652e228759f8ae2160f",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-43",
+      "duration_ms": 1916000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 752630,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 4,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 1082836,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1466762,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 1793852,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1916089,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5683540691",
+      "model_row_present": true,
+      "observed_end_ms": 1916000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.6595",
+      "snapshot_age_ms": 59917,
+      "snapshot_ms": 240083,
+      "source_sha256": "cee07edf188dd8d360d1ab81d31cc9f9c969b1f7426076461622a9dbb2a8df2a",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-44",
+      "duration_ms": 634000,
+      "events": [
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 634773,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5687787777",
+      "model_row_present": true,
+      "observed_end_ms": 634000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59904,
+      "snapshot_ms": 240096,
+      "source_sha256": "a3bdcc5a06bce36460afc69d793390dbe6f3e929abe033a8373e09192d694b57",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-45",
+      "duration_ms": 2105000,
+      "events": [
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 364150,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 769180,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1096976,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1425252,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 8,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 1756235,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2105779,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 2176235,
+      "match_id": "NA1_5687770560",
+      "model_row_present": false,
+      "observed_end_ms": 2105000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 15654,
+      "snapshot_ms": 2040581,
+      "source_sha256": "a1b5c10f80bb6444ee8f8561f8238c4d2c06a81bb2f5e252507ca4e1010b207b",
+      "spawn_index": 6,
+      "spawn_ms": 2056235
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-46",
+      "duration_ms": 1398000,
+      "events": [
+        {
+          "killerId": 4,
+          "killerTeamId": 100,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 536084,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 875134,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1203598,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1398505,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5690332204",
+      "model_row_present": true,
+      "observed_end_ms": 1398000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59921,
+      "snapshot_ms": 240079,
+      "source_sha256": "dfea9138cbdaadaeae371b4510c83f44880d14ebf3e1a72f960d6ebef77ace2c",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "neither",
+      "case_id": "case-47",
+      "duration_ms": 2357000,
+      "events": [
+        {
+          "killerId": 9,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 496413,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "CHEMTECH_DRAGON",
+          "timestamp": 812943,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1171608,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 5,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1587221,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1937395,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 2257091,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 2357334,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 420000,
+      "match_id": "NA1_5686598258",
+      "model_row_present": true,
+      "observed_end_ms": 2357000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59962,
+      "snapshot_ms": 240038,
+      "source_sha256": "f80f437f3d52da49fc59f4b9c38828f642cbc22378be37b56844009c41ff577d",
+      "spawn_index": 1,
+      "spawn_ms": 300000
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-48",
+      "duration_ms": 914000,
+      "events": [
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 420139,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 746399,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 914897,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "Pre-spawn snapshot too old",
+      "horizon_end_ms": 840139,
+      "match_id": "NA1_5690003533",
+      "model_row_present": false,
+      "observed_end_ms": 914000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 60005,
+      "snapshot_ms": 660134,
+      "source_sha256": "ee401b42f728f4dc5a7e037bff33f030d8142b2e2da1a0b7f736c6c8b2e36054",
+      "spawn_index": 2,
+      "spawn_ms": 720139
+    },
+    {
+      "automated_answer": "excluded",
+      "case_id": "case-49",
+      "duration_ms": 1935000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "FIRE_DRAGON",
+          "timestamp": 558790,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 944873,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 5,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1290891,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 2,
+          "killerTeamId": 100,
+          "monsterSubType": "WATER_DRAGON",
+          "timestamp": 1605588,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1935295,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": "incomplete_horizon",
+      "horizon_end_ms": 2025588,
+      "match_id": "NA1_5683477496",
+      "model_row_present": false,
+      "observed_end_ms": 1935000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.840.6595",
+      "snapshot_age_ms": 45123,
+      "snapshot_ms": 1860465,
+      "source_sha256": "b4c01692ad9b1e948d55a5798fa5d9826ad887ace279e58ef4814ea22b7b1835",
+      "spawn_index": 5,
+      "spawn_ms": 1905588
+    },
+    {
+      "automated_answer": "red",
+      "case_id": "case-50",
+      "duration_ms": 1331000,
+      "events": [
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "EARTH_DRAGON",
+          "timestamp": 659987,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "HEXTECH_DRAGON",
+          "timestamp": 975113,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": 7,
+          "killerTeamId": 200,
+          "monsterSubType": "AIR_DRAGON",
+          "timestamp": 1289028,
+          "type": "ELITE_MONSTER_KILL"
+        },
+        {
+          "killerId": null,
+          "killerTeamId": null,
+          "monsterSubType": null,
+          "timestamp": 1331948,
+          "type": "GAME_END"
+        }
+      ],
+      "exclusion_reason": null,
+      "horizon_end_ms": 1079987,
+      "match_id": "NA1_5686562282",
+      "model_row_present": true,
+      "observed_end_ms": 1331000,
+      "participant_teams": {
+        "1": 100,
+        "10": 200,
+        "2": 100,
+        "3": 100,
+        "4": 100,
+        "5": 100,
+        "6": 200,
+        "7": 200,
+        "8": 200,
+        "9": 200
+      },
+      "patch": "16.23.841.8428",
+      "snapshot_age_ms": 59782,
+      "snapshot_ms": 900205,
+      "source_sha256": "71f6daf8ac6ea74debc3c772f6d7157a87806965ebe94dcccde03d90dccbef49",
+      "spawn_index": 2,
+      "spawn_ms": 959987
+    }
+  ],
+  "created_at": "2026-12-04T06:51:15.460191+00:00",
+  "dataset_sha256": "a09f86ef11f8d8b75261cbae7d5a2f268b74cb410c495759ffe455355a372ac1",
+  "human_review_completed": false,
+  "packet_sha256": "6a862591b428a18ae4bcff9919860714fdbbcc9ce12aad56bbf853cc0a5fcb5a",
+  "rules": {
+    "allowed_patch_prefixes": [
+      "16.23"
+    ],
+    "first_spawn_ms": 300000,
+    "horizon_ms": 120000,
+    "max_snapshot_age_ms": 60000,
+    "near_pit_radius": 2500,
+    "pit_x": 9866,
+    "pit_y": 4414,
+    "respawn_ms": 300000,
+    "soul_dragon_count": 4,
+    "verification_note": "Provisionally accepted for development only: results/annotation-review-expanded-16.23-v1/review.json; 48 agent-inspected traces, zero independent label disagreements on 4,062 eligible opportunities among nonquarantined matches. Riot 26.23 patch notes reviewed; no ranked dragon timing change identified relative to prior documented assumptions. Two killerId=0 matches quarantined; human review and exact spawn observations not claimed. No final-test release.",
+    "verified": true,
+    "version": "sr-16.23-development-v1"
+  },
+  "sampling": "deterministic coverage sample, seed 441"
+}

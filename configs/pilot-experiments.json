@@ -1,0 +1,60 @@
+{
+  "feature_sets": {
+    "economy_context": {
+      "exclude_columns": [],
+      "groups": [
+        "economy",
+        "context"
+      ]
+    },
+    "setup": {
+      "exclude_columns": [],
+      "groups": [
+        "economy",
+        "context",
+        "positioning",
+        "availability"
+      ]
+    }
+  },
+  "forest": {
+    "class_weight": [
+      null,
+      "balanced"
+    ],
+    "max_depth": [
+      8,
+      null
+    ],
+    "min_samples_leaf": [
+      2,
+      10
+    ],
+    "n_estimators": [
+      100
+    ]
+  },
+  "knn": {
+    "n_neighbors": [
+      5,
+      15,
+      31
+    ],
+    "weights": [
+      "uniform",
+      "distance"
+    ]
+  },
+  "logistic": {
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "seed": 441
+}

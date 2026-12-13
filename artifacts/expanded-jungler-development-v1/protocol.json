@@ -1,0 +1,6382 @@
+{
+  "created_at": "2026-12-04T04:33:58.823439+00:00",
+  "dataset_sha256": "a09f86ef11f8d8b75261cbae7d5a2f268b74cb410c495759ffe455355a372ac1",
+  "environment": {
+    "numpy": "2.5.4",
+    "python": "3.12.5",
+    "sklearn": "1.9.1"
+  },
+  "experiment": {
+    "feature_sets": {
+      "economy_context_jungler": {
+        "exclude_columns": [],
+        "groups": [
+          "economy",
+          "context",
+          "jungler"
+        ]
+      },
+      "setup_jungler": {
+        "exclude_columns": [],
+        "groups": [
+          "economy",
+          "context",
+          "positioning",
+          "availability",
+          "jungler"
+        ]
+      }
+    },
+    "forest": {
+      "class_weight": [
+        null,
+        "balanced"
+      ],
+      "max_depth": [
+        8,
+        16,
+        null
+      ],
+      "min_samples_leaf": [
+        2,
+        10
+      ],
+      "n_estimators": [
+        300
+      ]
+    },
+    "knn": {
+      "n_neighbors": [
+        5,
+        15,
+        31
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ]
+    },
+    "logistic": {
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "seed": 441
+  },
+  "gold_validation": {
+    "accuracy": 0.5503875968992248,
+    "balanced_accuracy": 0.4529576990486686,
+    "class_counts": {
+      "blue": 388,
+      "neither": 195,
+      "red": 449
+    },
+    "confusion_matrix": [
+      [
+        268,
+        120,
+        0
+      ],
+      [
+        149,
+        300,
+        0
+      ],
+      [
+        103,
+        92,
+        0
+      ]
+    ],
+    "label_order": [
+      "blue",
+      "red",
+      "neither"
+    ],
+    "macro_f1": 0.40488600194669955,
+    "n": 1032,
+    "per_class": {
+      "accuracy": 0.5503875968992248,
+      "blue": {
+        "f1-score": 0.5903083700440529,
+        "precision": 0.5153846153846153,
+        "recall": 0.6907216494845361,
+        "support": 388.0
+      },
+      "macro avg": {
+        "f1-score": 0.40488600194669955,
+        "precision": 0.3671073717948718,
+        "recall": 0.4529576990486686,
+        "support": 1032.0
+      },
+      "neither": {
+        "f1-score": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 195.0
+      },
+      "red": {
+        "f1-score": 0.6243496357960457,
+        "precision": 0.5859375,
+        "recall": 0.6681514476614699,
+        "support": 449.0
+      },
+      "weighted avg": {
+        "f1-score": 0.49357813376891185,
+        "precision": 0.44869686847793677,
+        "recall": 0.5503875968992248,
+        "support": 1032.0
+      }
+    }
+  },
+  "models": [
+    {
+      "artifact_sha256": "4321f8f761567e6ae8679fc014459489cd79eac47ee999715f60f0db23c6ff5d",
+      "family": "majority",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_00",
+      "parameters": {},
+      "validation": {
+        "accuracy": 0.43507751937984496,
+        "balanced_accuracy": 0.3333333333333333,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            0,
+            388,
+            0
+          ],
+          [
+            0,
+            449,
+            0
+          ],
+          [
+            0,
+            195,
+            0
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.2021156875984695,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.43507751937984496,
+          "blue": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.2021156875984695,
+            "precision": 0.14502583979328165,
+            "recall": 0.3333333333333333,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6063470627954085,
+            "precision": 0.43507751937984496,
+            "recall": 1.0,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.2638079759642814,
+            "precision": 0.18929244786971938,
+            "recall": 0.43507751937984496,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "089f8d1e92e6bf2b8908e1d4bc64b03500eb36e83a1582bd840f86fc65db9abf",
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_01",
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6450440773506924,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            106,
+            270,
+            73
+          ],
+          [
+            23,
+            27,
+            145
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6250119228122354,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.613941018766756,
+            "precision": 0.6396648044692738,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6250119228122354,
+            "precision": 0.6159766365059015,
+            "recall": 0.6450440773506924,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6331877729257642,
+            "precision": 0.5513307984790875,
+            "recall": 0.7435897435897436,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.627906976744186,
+            "precision": 0.656934306569343,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6236540344575241,
+            "precision": 0.6304873580301699,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "24cc93e8978c0322687e45270c3887b55b20546a3cbb6bedf1d11c44df4b06d0",
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_02",
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6437425783027694,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            214,
+            130,
+            44
+          ],
+          [
+            97,
+            281,
+            71
+          ],
+          [
+            19,
+            29,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6238657655221708,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.596100278551532,
+            "precision": 0.6484848484848484,
+            "recall": 0.5515463917525774,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6238657655221708,
+            "precision": 0.6160633048037628,
+            "recall": 0.6437425783027694,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6433260393873085,
+            "precision": 0.5610687022900763,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6321709786276716,
+            "precision": 0.6386363636363637,
+            "recall": 0.6258351893095768,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6207173015138994,
+            "precision": 0.6276824083637726,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "9cbc6bcb0b06553ec254f25d483f75d5cf1a823e251acde86982d7ba1477a826",
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_03",
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6514297247817327,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            234,
+            105,
+            49
+          ],
+          [
+            112,
+            259,
+            78
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6260147992994999,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.6206896551724138,
+            "precision": 0.639344262295082,
+            "recall": 0.6030927835051546,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6260147992994999,
+            "precision": 0.6166785010389525,
+            "recall": 0.6514297247817327,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.638477801268499,
+            "precision": 0.5431654676258992,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6188769414575866,
+            "precision": 0.6675257731958762,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6232621164425487,
+            "precision": 0.6334320853900103,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "4be3d0db0715b696d74886e9d53fc2a3b4d91e805af7218195a1e5588a3950e3",
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_04",
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6395348837209303,
+        "balanced_accuracy": 0.6666425875458547,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            91,
+            51
+          ],
+          [
+            112,
+            261,
+            76
+          ],
+          [
+            22,
+            20,
+            153
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6402151713785073,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6395348837209303,
+          "blue": {
+            "f1-score": 0.640625,
+            "precision": 0.6473684210526316,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6402151713785073,
+            "precision": 0.6318032985690031,
+            "recall": 0.6666425875458547,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6442105263157895,
+            "precision": 0.5464285714285714,
+            "recall": 0.7846153846153846,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6358099878197321,
+            "precision": 0.7016129032258065,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6392075941498436,
+            "precision": 0.6518960390943602,
+            "recall": 0.6395348837209303,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "daa84ba571ce56faa0f003c4a2d74d40b8109548ab3c1bd03e675619006514ff",
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_05",
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6298449612403101,
+        "balanced_accuracy": 0.6528663180983343,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            233,
+            110,
+            45
+          ],
+          [
+            109,
+            269,
+            71
+          ],
+          [
+            20,
+            27,
+            148
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6318177579023813,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6298449612403101,
+          "blue": {
+            "f1-score": 0.6213333333333333,
+            "precision": 0.643646408839779,
+            "recall": 0.6005154639175257,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6318177579023813,
+            "precision": 0.6222713486001731,
+            "recall": 0.6528663180983343,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.644880174291939,
+            "precision": 0.5606060606060606,
+            "recall": 0.7589743589743589,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6292397660818714,
+            "precision": 0.6625615763546798,
+            "recall": 0.5991091314031181,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6292225022199822,
+            "precision": 0.6361852095264218,
+            "recall": 0.6298449612403101,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "a093a4fda26b1df617aeb3a080512020ece993d87027f018821eb7297b6cdf50",
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_06",
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6201550387596899,
+        "balanced_accuracy": 0.645942560209086,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            114,
+            262,
+            73
+          ],
+          [
+            21,
+            25,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6235115954828095,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6201550387596899,
+          "blue": {
+            "f1-score": 0.6090425531914894,
+            "precision": 0.6291208791208791,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6235115954828095,
+            "precision": 0.6135132990396517,
+            "recall": 0.645942560209086,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.645021645021645,
+            "precision": 0.5580524344569289,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6164705882352941,
+            "precision": 0.6533665835411472,
+            "recall": 0.5835189309576837,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6190726991619823,
+            "precision": 0.6262410095232338,
+            "recall": 0.6201550387596899,
+            "support": 1032.0
+          }
+        }
+      }
+    }
+  ],
+  "primary_comparison": "selected model minus gold-lead balanced accuracy; paired match bootstrap",
+  "protocol_sha256": "22229198c02e90f6b78ae8846d7b14cf28c38af9789914782f5fd2c5feda769c",
+  "scope": "development_only",
+  "search_results": [
+    {
+      "family": "majority",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {},
+      "validation": {
+        "accuracy": 0.43507751937984496,
+        "balanced_accuracy": 0.3333333333333333,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            0,
+            388,
+            0
+          ],
+          [
+            0,
+            449,
+            0
+          ],
+          [
+            0,
+            195,
+            0
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.2021156875984695,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.43507751937984496,
+          "blue": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.2021156875984695,
+            "precision": 0.14502583979328165,
+            "recall": 0.3333333333333333,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6063470627954085,
+            "precision": 0.43507751937984496,
+            "recall": 1.0,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.2638079759642814,
+            "precision": 0.18929244786971938,
+            "recall": 0.43507751937984496,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.5794573643410853,
+        "balanced_accuracy": 0.5790994605060226,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            230,
+            127,
+            31
+          ],
+          [
+            134,
+            256,
+            59
+          ],
+          [
+            36,
+            47,
+            112
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.5768227247418145,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.5794573643410853,
+          "blue": {
+            "f1-score": 0.583756345177665,
+            "precision": 0.575,
+            "recall": 0.5927835051546392,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.5768227247418145,
+            "precision": 0.5749347609179523,
+            "recall": 0.5790994605060226,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.5642317380352645,
+            "precision": 0.5544554455445545,
+            "recall": 0.5743589743589743,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.5824800910125142,
+            "precision": 0.5953488372093023,
+            "recall": 0.5701559020044543,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.5795118330527417,
+            "precision": 0.5799713563838806,
+            "recall": 0.5794573643410853,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.5726744186046512,
+        "balanced_accuracy": 0.5649994770101306,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            220,
+            137,
+            31
+          ],
+          [
+            123,
+            267,
+            59
+          ],
+          [
+            33,
+            58,
+            104
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.5655965485173097,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.5726744186046512,
+          "blue": {
+            "f1-score": 0.5759162303664922,
+            "precision": 0.5851063829787234,
+            "recall": 0.5670103092783505,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.5655965485173097,
+            "precision": 0.5663703117092017,
+            "recall": 0.5649994770101306,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.5347043701799485,
+            "precision": 0.5360824742268041,
+            "recall": 0.5333333333333333,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.5861690450054885,
+            "precision": 0.577922077922078,
+            "recall": 0.5946547884187082,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.5725898747817376,
+            "precision": 0.5727174147838997,
+            "recall": 0.5726744186046512,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 15,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.6065891472868217,
+        "balanced_accuracy": 0.6113738129454612,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            121,
+            38
+          ],
+          [
+            112,
+            273,
+            64
+          ],
+          [
+            27,
+            44,
+            124
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6034839336345833,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6065891472868217,
+          "blue": {
+            "f1-score": 0.6058201058201058,
+            "precision": 0.6222826086956522,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6034839336345833,
+            "precision": 0.5980809487667368,
+            "recall": 0.6113738129454612,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.5890736342042755,
+            "precision": 0.5486725663716814,
+            "recall": 0.6358974358974359,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6155580608793687,
+            "precision": 0.6232876712328768,
+            "recall": 0.6080178173719376,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6068925669213869,
+            "precision": 0.6088110145348378,
+            "recall": 0.6065891472868217,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.6182170542635659,
+        "balanced_accuracy": 0.6233002485820891,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            230,
+            121,
+            37
+          ],
+          [
+            104,
+            281,
+            64
+          ],
+          [
+            21,
+            47,
+            127
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6151399039450077,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6182170542635659,
+          "blue": {
+            "f1-score": 0.6191117092866757,
+            "precision": 0.647887323943662,
+            "recall": 0.5927835051546392,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6151399039450077,
+            "precision": 0.610246685704296,
+            "recall": 0.6233002485820891,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6004728132387707,
+            "precision": 0.5570175438596491,
+            "recall": 0.6512820512820513,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6258351893095768,
+            "precision": 0.6258351893095768,
+            "recall": 0.6258351893095768,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.618515059868983,
+            "precision": 0.6211227739755547,
+            "recall": 0.6182170542635659,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6450440773506924,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            106,
+            270,
+            73
+          ],
+          [
+            23,
+            27,
+            145
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6250119228122354,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.613941018766756,
+            "precision": 0.6396648044692738,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6250119228122354,
+            "precision": 0.6159766365059015,
+            "recall": 0.6450440773506924,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6331877729257642,
+            "precision": 0.5513307984790875,
+            "recall": 0.7435897435897436,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.627906976744186,
+            "precision": 0.656934306569343,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6236540344575241,
+            "precision": 0.6304873580301699,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6433258642922731,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            227,
+            117,
+            44
+          ],
+          [
+            107,
+            270,
+            72
+          ],
+          [
+            21,
+            29,
+            145
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6237595693645486,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.6110363391655451,
+            "precision": 0.6394366197183099,
+            "recall": 0.5850515463917526,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6237595693645486,
+            "precision": 0.6146768789374424,
+            "recall": 0.6433258642922731,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6359649122807017,
+            "precision": 0.5555555555555556,
+            "recall": 0.7435897435897436,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6242774566473989,
+            "precision": 0.6490384615384616,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6215075925636148,
+            "precision": 0.6277645455569834,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.5736434108527132,
+        "balanced_accuracy": 0.5723276640446525,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            235,
+            114,
+            39
+          ],
+          [
+            137,
+            248,
+            64
+          ],
+          [
+            46,
+            40,
+            109
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.5671989332578393,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.5736434108527132,
+          "blue": {
+            "f1-score": 0.5831265508684863,
+            "precision": 0.562200956937799,
+            "recall": 0.6056701030927835,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.5671989332578393,
+            "precision": 0.5644224410731992,
+            "recall": 0.5723276640446525,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.5356265356265356,
+            "precision": 0.5141509433962265,
+            "recall": 0.558974358974359,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.5828437132784959,
+            "precision": 0.6169154228855721,
+            "recall": 0.5523385300668151,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.5740282010137518,
+            "precision": 0.5769267733815427,
+            "recall": 0.5736434108527132,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 5,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.5765503875968992,
+        "balanced_accuracy": 0.5696363464025852,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            226,
+            126,
+            36
+          ],
+          [
+            125,
+            264,
+            60
+          ],
+          [
+            31,
+            59,
+            105
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.5684297637527036,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.5765503875968992,
+          "blue": {
+            "f1-score": 0.587012987012987,
+            "precision": 0.5916230366492147,
+            "recall": 0.5824742268041238,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.5684297637527036,
+            "precision": 0.5673281234309336,
+            "recall": 0.5696363464025852,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.5303030303030303,
+            "precision": 0.5223880597014925,
+            "recall": 0.5384615384615384,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.5879732739420935,
+            "precision": 0.5879732739420935,
+            "recall": 0.5879732739420935,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.5767152421222188,
+            "precision": 0.5769529165326418,
+            "recall": 0.5765503875968992,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 15,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.6046511627906976,
+        "balanced_accuracy": 0.6227601756853473,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            215,
+            130,
+            43
+          ],
+          [
+            112,
+            270,
+            67
+          ],
+          [
+            24,
+            32,
+            139
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6069777851928164,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6046511627906976,
+          "blue": {
+            "f1-score": 0.5818673883626523,
+            "precision": 0.6125356125356125,
+            "recall": 0.5541237113402062,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6069777851928164,
+            "precision": 0.5985895147541734,
+            "recall": 0.6227601756853473,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6261261261261262,
+            "precision": 0.5582329317269076,
+            "recall": 0.7128205128205128,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6129398410896708,
+            "precision": 0.625,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6037491569075251,
+            "precision": 0.6076979063474465,
+            "recall": 0.6046511627906976,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.6036821705426356,
+        "balanced_accuracy": 0.6203504777850978,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            209,
+            137,
+            42
+          ],
+          [
+            107,
+            276,
+            66
+          ],
+          [
+            22,
+            35,
+            138
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6056641770927486,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6036821705426356,
+          "blue": {
+            "f1-score": 0.5757575757575758,
+            "precision": 0.6183431952662722,
+            "recall": 0.538659793814433,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6056641770927486,
+            "precision": 0.5984634111979328,
+            "recall": 0.6203504777850978,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6258503401360545,
+            "precision": 0.5609756097560976,
+            "recall": 0.7076923076923077,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6153846153846154,
+            "precision": 0.6160714285714286,
+            "recall": 0.6146993318485523,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6024636124303899,
+            "precision": 0.606514995246438,
+            "recall": 0.6036821705426356,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6437425783027694,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            214,
+            130,
+            44
+          ],
+          [
+            97,
+            281,
+            71
+          ],
+          [
+            19,
+            29,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6238657655221708,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.596100278551532,
+            "precision": 0.6484848484848484,
+            "recall": 0.5515463917525774,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6238657655221708,
+            "precision": 0.6160633048037628,
+            "recall": 0.6437425783027694,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6433260393873085,
+            "precision": 0.5610687022900763,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6321709786276716,
+            "precision": 0.6386363636363637,
+            "recall": 0.6258351893095768,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6207173015138994,
+            "precision": 0.6276824083637726,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "distance"
+      },
+      "validation": {
+        "accuracy": 0.6191860465116279,
+        "balanced_accuracy": 0.6411652587151404,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            211,
+            133,
+            44
+          ],
+          [
+            97,
+            281,
+            71
+          ],
+          [
+            20,
+            28,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.621154492777647,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6191860465116279,
+          "blue": {
+            "f1-score": 0.5893854748603352,
+            "precision": 0.6432926829268293,
+            "recall": 0.5438144329896907,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.621154492777647,
+            "precision": 0.6133693305172491,
+            "recall": 0.6411652587151404,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6433260393873085,
+            "precision": 0.5610687022900763,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6307519640852974,
+            "precision": 0.6357466063348416,
+            "recall": 0.6258351893095768,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6175753622099165,
+            "precision": 0.624473046672983,
+            "recall": 0.6191860465116279,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.625,
+        "balanced_accuracy": 0.64581975080563,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            221,
+            122,
+            45
+          ],
+          [
+            97,
+            278,
+            74
+          ],
+          [
+            20,
+            29,
+            146
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6256184796273212,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.625,
+          "blue": {
+            "f1-score": 0.6088154269972452,
+            "precision": 0.6538461538461539,
+            "recall": 0.5695876288659794,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6256184796273212,
+            "precision": 0.6176027326970722,
+            "recall": 0.64581975080563,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6347826086956522,
+            "precision": 0.5509433962264151,
+            "recall": 0.7487179487179487,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6332574031890661,
+            "precision": 0.6480186480186481,
+            "recall": 0.6191536748329621,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6243561709326299,
+            "precision": 0.6318669020511934,
+            "recall": 0.625,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6211240310077519,
+        "balanced_accuracy": 0.6488524051941038,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            231,
+            107,
+            50
+          ],
+          [
+            114,
+            259,
+            76
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6235926646202675,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6211240310077519,
+          "blue": {
+            "f1-score": 0.6135458167330677,
+            "precision": 0.6328767123287671,
+            "recall": 0.595360824742268,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6235926646202675,
+            "precision": 0.6140352100739815,
+            "recall": 0.6488524051941038,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6398305084745762,
+            "precision": 0.5451263537906137,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6174016686531585,
+            "precision": 0.6641025641025641,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6201899954169,
+            "precision": 0.6298816421073474,
+            "recall": 0.6211240310077519,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.625,
+        "balanced_accuracy": 0.6469034780494382,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            222,
+            121,
+            45
+          ],
+          [
+            100,
+            276,
+            73
+          ],
+          [
+            20,
+            28,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6263095200777405,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.625,
+          "blue": {
+            "f1-score": 0.6082191780821918,
+            "precision": 0.6491228070175439,
+            "recall": 0.5721649484536082,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6263095200777405,
+            "precision": 0.6177505176185005,
+            "recall": 0.6469034780494382,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6391304347826087,
+            "precision": 0.5547169811320755,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.631578947368421,
+            "precision": 0.6494117647058824,
+            "recall": 0.6146993318485523,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6242232783400389,
+            "precision": 0.6314102158880841,
+            "recall": 0.625,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6497115117233134,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            232,
+            106,
+            50
+          ],
+          [
+            114,
+            259,
+            76
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.624451182893398,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.6153846153846154,
+            "precision": 0.6338797814207651,
+            "recall": 0.5979381443298969,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.624451182893398,
+            "precision": 0.6149386346163036,
+            "recall": 0.6497115117233134,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6398305084745762,
+            "precision": 0.5451263537906137,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6181384248210023,
+            "precision": 0.6658097686375322,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6212018727387627,
+            "precision": 0.6310015312971691,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 10.0,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.625,
+        "balanced_accuracy": 0.6469034780494382,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            222,
+            121,
+            45
+          ],
+          [
+            100,
+            276,
+            73
+          ],
+          [
+            20,
+            28,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6263095200777405,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.625,
+          "blue": {
+            "f1-score": 0.6082191780821918,
+            "precision": 0.6491228070175439,
+            "recall": 0.5721649484536082,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6263095200777405,
+            "precision": 0.6177505176185005,
+            "recall": 0.6469034780494382,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6391304347826087,
+            "precision": 0.5547169811320755,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.631578947368421,
+            "precision": 0.6494117647058824,
+            "recall": 0.6146993318485523,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6242232783400389,
+            "precision": 0.6314102158880841,
+            "recall": 0.625,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6514297247817327,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            234,
+            105,
+            49
+          ],
+          [
+            112,
+            259,
+            78
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6260147992994999,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.6206896551724138,
+            "precision": 0.639344262295082,
+            "recall": 0.6030927835051546,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6260147992994999,
+            "precision": 0.6166785010389525,
+            "recall": 0.6514297247817327,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.638477801268499,
+            "precision": 0.5431654676258992,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6188769414575866,
+            "precision": 0.6675257731958762,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6232621164425487,
+            "precision": 0.6334320853900103,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6461610875520365,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            222,
+            121,
+            45
+          ],
+          [
+            102,
+            275,
+            72
+          ],
+          [
+            18,
+            30,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6257711608235379,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.6082191780821918,
+            "precision": 0.6491228070175439,
+            "recall": 0.5721649484536082,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6257711608235379,
+            "precision": 0.6171602983130039,
+            "recall": 0.6461610875520365,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6405228758169934,
+            "precision": 0.5568181818181818,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6285714285714286,
+            "precision": 0.6455399061032864,
+            "recall": 0.6124721603563474,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6231778811131546,
+            "precision": 0.6301226864512869,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6337209302325582,
+        "balanced_accuracy": 0.6609878012858289,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            244,
+            95,
+            49
+          ],
+          [
+            113,
+            258,
+            78
+          ],
+          [
+            21,
+            22,
+            152
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6348798404063799,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6337209302325582,
+          "blue": {
+            "f1-score": 0.6370757180156658,
+            "precision": 0.6455026455026455,
+            "recall": 0.6288659793814433,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6348798404063799,
+            "precision": 0.6261018376287193,
+            "recall": 0.6609878012858289,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6413502109704642,
+            "precision": 0.5448028673835126,
+            "recall": 0.7794871794871795,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6262135922330098,
+            "precision": 0.688,
+            "recall": 0.5746102449888641,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6331575316297869,
+            "precision": 0.6449647147236545,
+            "recall": 0.6337209302325582,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.6298449612403101,
+        "balanced_accuracy": 0.6519325898438704,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            225,
+            118,
+            45
+          ],
+          [
+            100,
+            277,
+            72
+          ],
+          [
+            19,
+            28,
+            148
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6311844867158841,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6298449612403101,
+          "blue": {
+            "f1-score": 0.6147540983606558,
+            "precision": 0.6540697674418605,
+            "recall": 0.5798969072164949,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6311844867158841,
+            "precision": 0.6224688897256653,
+            "recall": 0.6519325898438704,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6434782608695652,
+            "precision": 0.5584905660377358,
+            "recall": 0.7589743589743589,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6353211009174312,
+            "precision": 0.6548463356973995,
+            "recall": 0.6169265033407573,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6291298695207619,
+            "precision": 0.6363476113109813,
+            "recall": 0.6298449612403101,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6366279069767442,
+        "balanced_accuracy": 0.6634484048416498,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            92,
+            50
+          ],
+          [
+            113,
+            259,
+            77
+          ],
+          [
+            23,
+            20,
+            152
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6373395223348913,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6366279069767442,
+          "blue": {
+            "f1-score": 0.638961038961039,
+            "precision": 0.643979057591623,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6373395223348913,
+            "precision": 0.6289650441741018,
+            "recall": 0.6634484048416498,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6413502109704642,
+            "precision": 0.5448028673835126,
+            "recall": 0.7794871794871795,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6317073170731707,
+            "precision": 0.6981132075471698,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6362565500212958,
+            "precision": 0.6487919221647421,
+            "recall": 0.6366279069767442,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 10.0,
+        "class_weight": null
+      },
+      "validation": {
+        "accuracy": 0.6288759689922481,
+        "balanced_accuracy": 0.6493728929542766,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            226,
+            119,
+            43
+          ],
+          [
+            101,
+            277,
+            71
+          ],
+          [
+            19,
+            30,
+            146
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6302349712049984,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6288759689922481,
+          "blue": {
+            "f1-score": 0.6158038147138964,
+            "precision": 0.653179190751445,
+            "recall": 0.5824742268041238,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6302349712049984,
+            "precision": 0.6216507980246481,
+            "recall": 0.6493728929542766,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6417582417582418,
+            "precision": 0.5615384615384615,
+            "recall": 0.7487179487179487,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6331428571428571,
+            "precision": 0.6502347417840375,
+            "recall": 0.6169265033407573,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6282518218110387,
+            "precision": 0.6345822917370093,
+            "recall": 0.6288759689922481,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6395348837209303,
+        "balanced_accuracy": 0.6666425875458547,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            91,
+            51
+          ],
+          [
+            112,
+            261,
+            76
+          ],
+          [
+            22,
+            20,
+            153
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6402151713785073,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6395348837209303,
+          "blue": {
+            "f1-score": 0.640625,
+            "precision": 0.6473684210526316,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6402151713785073,
+            "precision": 0.6318032985690031,
+            "recall": 0.6666425875458547,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6442105263157895,
+            "precision": 0.5464285714285714,
+            "recall": 0.7846153846153846,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6358099878197321,
+            "precision": 0.7016129032258065,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6392075941498436,
+            "precision": 0.6518960390943602,
+            "recall": 0.6395348837209303,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.623062015503876,
+        "balanced_accuracy": 0.6447685509805225,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            233,
+            110,
+            45
+          ],
+          [
+            115,
+            265,
+            69
+          ],
+          [
+            20,
+            30,
+            145
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6252591785077762,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.623062015503876,
+          "blue": {
+            "f1-score": 0.6164021164021164,
+            "precision": 0.6331521739130435,
+            "recall": 0.6005154639175257,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6252591785077762,
+            "precision": 0.6157729071376414,
+            "recall": 0.6447685509805225,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6387665198237885,
+            "precision": 0.5598455598455598,
+            "recall": 0.7435897435897436,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6206088992974239,
+            "precision": 0.654320987654321,
+            "recall": 0.5902004454342984,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6224582251106621,
+            "precision": 0.6285107084350148,
+            "recall": 0.623062015503876,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6298449612403101,
+        "balanced_accuracy": 0.6528663180983343,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            233,
+            110,
+            45
+          ],
+          [
+            109,
+            269,
+            71
+          ],
+          [
+            20,
+            27,
+            148
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6318177579023813,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6298449612403101,
+          "blue": {
+            "f1-score": 0.6213333333333333,
+            "precision": 0.643646408839779,
+            "recall": 0.6005154639175257,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6318177579023813,
+            "precision": 0.6222713486001731,
+            "recall": 0.6528663180983343,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.644880174291939,
+            "precision": 0.5606060606060606,
+            "recall": 0.7589743589743589,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6292397660818714,
+            "precision": 0.6625615763546798,
+            "recall": 0.5991091314031181,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6292225022199822,
+            "precision": 0.6361852095264218,
+            "recall": 0.6298449612403101,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6143410852713178,
+        "balanced_accuracy": 0.6322015361576355,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            224,
+            121,
+            43
+          ],
+          [
+            114,
+            270,
+            65
+          ],
+          [
+            22,
+            33,
+            140
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6165137861288618,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6143410852713178,
+          "blue": {
+            "f1-score": 0.5989304812834224,
+            "precision": 0.6222222222222222,
+            "recall": 0.5773195876288659,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6165137861288618,
+            "precision": 0.6078436013615564,
+            "recall": 0.6322015361576355,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6320541760722348,
+            "precision": 0.5645161290322581,
+            "recall": 0.717948717948718,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6185567010309279,
+            "precision": 0.6367924528301887,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6137282459640895,
+            "precision": 0.6176576344033597,
+            "recall": 0.6143410852713178,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 16,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.625,
+        "balanced_accuracy": 0.648070638367518,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            232,
+            111,
+            45
+          ],
+          [
+            112,
+            266,
+            71
+          ],
+          [
+            19,
+            29,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6273288319224161,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.625,
+          "blue": {
+            "f1-score": 0.6178428761651131,
+            "precision": 0.6391184573002755,
+            "recall": 0.5979381443298969,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6273288319224161,
+            "precision": 0.617742077436703,
+            "recall": 0.648070638367518,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6419213973799127,
+            "precision": 0.55893536121673,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6222222222222222,
+            "precision": 0.6551724137931034,
+            "recall": 0.5924276169265034,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6242979517625239,
+            "precision": 0.6309522971539464,
+            "recall": 0.625,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6143410852713178,
+        "balanced_accuracy": 0.6298840826806754,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            116,
+            43
+          ],
+          [
+            116,
+            268,
+            65
+          ],
+          [
+            21,
+            37,
+            137
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6154154274843929,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6143410852713178,
+          "blue": {
+            "f1-score": 0.6074270557029178,
+            "precision": 0.6256830601092896,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6154154274843929,
+            "precision": 0.6071487686750777,
+            "recall": 0.6298840826806754,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6227272727272727,
+            "precision": 0.5591836734693878,
+            "recall": 0.7025641025641025,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6160919540229886,
+            "precision": 0.6365795724465558,
+            "recall": 0.5968819599109132,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6140879875492946,
+            "precision": 0.6178585965866652,
+            "recall": 0.6143410852713178,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.625968992248062,
+        "balanced_accuracy": 0.6486963128331117,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            231,
+            112,
+            45
+          ],
+          [
+            110,
+            268,
+            71
+          ],
+          [
+            19,
+            29,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6280923603040224,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.625968992248062,
+          "blue": {
+            "f1-score": 0.6176470588235294,
+            "precision": 0.6416666666666667,
+            "recall": 0.595360824742268,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6280923603040224,
+            "precision": 0.6186195838665928,
+            "recall": 0.6486963128331117,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6419213973799127,
+            "precision": 0.55893536121673,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6247086247086248,
+            "precision": 0.6552567237163814,
+            "recall": 0.5968819599109132,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6253061083399079,
+            "precision": 0.6319470262137444,
+            "recall": 0.625968992248062,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6182170542635659,
+        "balanced_accuracy": 0.6479091100517868,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            242,
+            99,
+            47
+          ],
+          [
+            127,
+            245,
+            77
+          ],
+          [
+            21,
+            23,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6217171189064881,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6182170542635659,
+          "blue": {
+            "f1-score": 0.622107969151671,
+            "precision": 0.6205128205128205,
+            "recall": 0.6237113402061856,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6217171189064881,
+            "precision": 0.6123928871612795,
+            "recall": 0.6479091100517868,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6425531914893617,
+            "precision": 0.5490909090909091,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6004901960784313,
+            "precision": 0.667574931880109,
+            "recall": 0.5456570155902004,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6165657581496992,
+            "precision": 0.6274930678739057,
+            "recall": 0.6182170542635659,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6211240310077519,
+        "balanced_accuracy": 0.6494027023956076,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            244,
+            98,
+            46
+          ],
+          [
+            125,
+            247,
+            77
+          ],
+          [
+            20,
+            25,
+            150
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6240856240856241,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6211240310077519,
+          "blue": {
+            "f1-score": 0.6280566280566281,
+            "precision": 0.6272493573264781,
+            "recall": 0.6288659793814433,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6240856240856241,
+            "precision": 0.6147558247815318,
+            "recall": 0.6494027023956076,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6410256410256411,
+            "precision": 0.5494505494505495,
+            "recall": 0.7692307692307693,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6031746031746031,
+            "precision": 0.6675675675675675,
+            "recall": 0.5501113585746102,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.619681558635047,
+            "precision": 0.6300905480846594,
+            "recall": 0.6211240310077519,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6124031007751938,
+        "balanced_accuracy": 0.641437311569105,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            233,
+            106,
+            49
+          ],
+          [
+            124,
+            249,
+            76
+          ],
+          [
+            20,
+            25,
+            150
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6160573209027926,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6124031007751938,
+          "blue": {
+            "f1-score": 0.6091503267973856,
+            "precision": 0.6180371352785146,
+            "recall": 0.6005154639175257,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6160573209027926,
+            "precision": 0.6062516128759322,
+            "recall": 0.641437311569105,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6382978723404256,
+            "precision": 0.5454545454545454,
+            "recall": 0.7692307692307693,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6007237635705669,
+            "precision": 0.6552631578947369,
+            "recall": 0.5545657015590201,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6109916489796057,
+            "precision": 0.6205186073124389,
+            "recall": 0.6124031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 16,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.623062015503876,
+        "balanced_accuracy": 0.6520879266660269,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            96,
+            46
+          ],
+          [
+            126,
+            246,
+            77
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.626124484434163,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.623062015503876,
+          "blue": {
+            "f1-score": 0.6307692307692307,
+            "precision": 0.6275510204081632,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.626124484434163,
+            "precision": 0.6169256861533653,
+            "recall": 0.6520879266660269,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6439232409381663,
+            "precision": 0.551094890510949,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.603680981595092,
+            "precision": 0.6721311475409836,
+            "recall": 0.5478841870824054,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6214692386217058,
+            "precision": 0.6325001790832403,
+            "recall": 0.623062015503876,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6497949447975852,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            241,
+            100,
+            47
+          ],
+          [
+            122,
+            251,
+            76
+          ],
+          [
+            22,
+            23,
+            150
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6248446067757928,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.6235446313065977,
+            "precision": 0.625974025974026,
+            "recall": 0.6211340206185567,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6248446067757928,
+            "precision": 0.6155158566923273,
+            "recall": 0.6497949447975852,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6410256410256411,
+            "precision": 0.5494505494505495,
+            "recall": 0.7692307692307693,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6099635479951397,
+            "precision": 0.6711229946524064,
+            "recall": 0.5590200445434298,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6209389050356372,
+            "precision": 0.6311579494377031,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6501450928930091,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            244,
+            98,
+            46
+          ],
+          [
+            124,
+            248,
+            77
+          ],
+          [
+            21,
+            24,
+            150
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6248996248996249,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.6280566280566281,
+            "precision": 0.6272493573264781,
+            "recall": 0.6288659793814433,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6248996248996249,
+            "precision": 0.6156567256824327,
+            "recall": 0.6501450928930091,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6410256410256411,
+            "precision": 0.5494505494505495,
+            "recall": 0.7692307692307693,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6056166056166056,
+            "precision": 0.6702702702702703,
+            "recall": 0.5523385300668151,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.620744018999833,
+            "precision": 0.6312664332721725,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6191860465116279,
+        "balanced_accuracy": 0.6443498745314923,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            230,
+            113,
+            45
+          ],
+          [
+            116,
+            261,
+            72
+          ],
+          [
+            21,
+            26,
+            148
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6225302578158888,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6191860465116279,
+          "blue": {
+            "f1-score": 0.609271523178808,
+            "precision": 0.6267029972752044,
+            "recall": 0.5927835051546392,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6225302578158888,
+            "precision": 0.6125645211043134,
+            "recall": 0.6443498745314923,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6434782608695652,
+            "precision": 0.5584905660377358,
+            "recall": 0.7589743589743589,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6148409893992933,
+            "precision": 0.6525,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6181581551387842,
+            "precision": 0.6250377163954823,
+            "recall": 0.6191860465116279,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6201550387596899,
+        "balanced_accuracy": 0.645942560209086,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            114,
+            262,
+            73
+          ],
+          [
+            21,
+            25,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6235115954828095,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6201550387596899,
+          "blue": {
+            "f1-score": 0.6090425531914894,
+            "precision": 0.6291208791208791,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6235115954828095,
+            "precision": 0.6135132990396517,
+            "recall": 0.645942560209086,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.645021645021645,
+            "precision": 0.5580524344569289,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6164705882352941,
+            "precision": 0.6533665835411472,
+            "recall": 0.5835189309576837,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6190726991619823,
+            "precision": 0.6262410095232338,
+            "recall": 0.6201550387596899,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6191860465116279,
+        "balanced_accuracy": 0.6398982495244522,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            225,
+            120,
+            43
+          ],
+          [
+            113,
+            270,
+            66
+          ],
+          [
+            21,
+            30,
+            144
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6222235646515043,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6191860465116279,
+          "blue": {
+            "f1-score": 0.6024096385542169,
+            "precision": 0.6267409470752089,
+            "recall": 0.5798969072164949,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6222235646515043,
+            "precision": 0.6129226834688867,
+            "recall": 0.6398982495244522,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6428571428571429,
+            "precision": 0.5691699604743083,
+            "recall": 0.7384615384615385,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6214039125431531,
+            "precision": 0.6428571428571429,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6183163171977275,
+            "precision": 0.6228745028105894,
+            "recall": 0.6191860465116279,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 16,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6143410852713178,
+        "balanced_accuracy": 0.6409046370656363,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            224,
+            119,
+            45
+          ],
+          [
+            115,
+            261,
+            73
+          ],
+          [
+            21,
+            25,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6183977813678875,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6143410852713178,
+          "blue": {
+            "f1-score": 0.5989304812834224,
+            "precision": 0.6222222222222222,
+            "recall": 0.5773195876288659,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6183977813678875,
+            "precision": 0.6082397003745318,
+            "recall": 0.6409046370656363,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.645021645021645,
+            "precision": 0.5580524344569289,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6112412177985949,
+            "precision": 0.6444444444444445,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.612995692159649,
+            "precision": 0.6197655062954254,
+            "recall": 0.6143410852713178,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6153100775193798,
+        "balanced_accuracy": 0.6359616763228454,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            225,
+            119,
+            44
+          ],
+          [
+            115,
+            267,
+            67
+          ],
+          [
+            20,
+            32,
+            143
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6181640932875896,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6153100775193798,
+          "blue": {
+            "f1-score": 0.6016042780748663,
+            "precision": 0.625,
+            "recall": 0.5798969072164949,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6181640932875896,
+            "precision": 0.6089160356151653,
+            "recall": 0.6359616763228454,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6369710467706013,
+            "precision": 0.562992125984252,
+            "recall": 0.7333333333333333,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.615916955017301,
+            "precision": 0.638755980861244,
+            "recall": 0.5946547884187082,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6145140763721739,
+            "precision": 0.6192683139279339,
+            "recall": 0.6153100775193798,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6114341085271318,
+        "balanced_accuracy": 0.6384440335098155,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            222,
+            121,
+            45
+          ],
+          [
+            116,
+            260,
+            73
+          ],
+          [
+            21,
+            25,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6158620965215765,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6114341085271318,
+          "blue": {
+            "f1-score": 0.5943775100401606,
+            "precision": 0.6183844011142061,
+            "recall": 0.5721649484536082,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6158620965215765,
+            "precision": 0.6056103080803619,
+            "recall": 0.6384440335098155,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.645021645021645,
+            "precision": 0.5580524344569289,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6081871345029239,
+            "precision": 0.6403940886699507,
+            "recall": 0.579064587973274,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6099551531653254,
+            "precision": 0.6165603858180435,
+            "recall": 0.6114341085271318,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6162790697674418,
+        "balanced_accuracy": 0.6437900104421354,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            236,
+            107,
+            45
+          ],
+          [
+            123,
+            251,
+            75
+          ],
+          [
+            23,
+            23,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6200158898019305,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6162790697674418,
+          "blue": {
+            "f1-score": 0.612987012987013,
+            "precision": 0.6178010471204188,
+            "recall": 0.6082474226804123,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6200158898019305,
+            "precision": 0.6101656812546538,
+            "recall": 0.6437900104421354,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6048192771084338,
+            "precision": 0.6587926509186351,
+            "recall": 0.5590200445434298,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6149611292889197,
+            "precision": 0.623561878838708,
+            "recall": 0.6162790697674418,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6182170542635659,
+        "balanced_accuracy": 0.6457416555641706,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            240,
+            103,
+            45
+          ],
+          [
+            125,
+            249,
+            75
+          ],
+          [
+            23,
+            23,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6217223374600359,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6182170542635659,
+          "blue": {
+            "f1-score": 0.6185567010309279,
+            "precision": 0.6185567010309279,
+            "recall": 0.6185567010309279,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6217223374600359,
+            "precision": 0.6121533489186116,
+            "recall": 0.6457416555641706,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6043689320388349,
+            "precision": 0.664,
+            "recall": 0.5545657015590201,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6168592242741804,
+            "precision": 0.6261115817987954,
+            "recall": 0.6182170542635659,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 16,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6172480620155039,
+        "balanced_accuracy": 0.644415684907729,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            235,
+            108,
+            45
+          ],
+          [
+            121,
+            253,
+            75
+          ],
+          [
+            22,
+            24,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6208443437021338,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6172480620155039,
+          "blue": {
+            "f1-score": 0.6135770234986945,
+            "precision": 0.6216931216931217,
+            "recall": 0.6056701030927835,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6208443437021338,
+            "precision": 0.610913108186962,
+            "recall": 0.644415684907729,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6067146282973621,
+            "precision": 0.6571428571428571,
+            "recall": 0.5634743875278396,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6160075796400449,
+            "precision": 0.6243073900101077,
+            "recall": 0.6172480620155039,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": 16,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6162790697674418,
+        "balanced_accuracy": 0.6441401585375593,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            239,
+            104,
+            45
+          ],
+          [
+            126,
+            248,
+            75
+          ],
+          [
+            22,
+            24,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6200758980236177,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6162790697674418,
+          "blue": {
+            "f1-score": 0.6167741935483871,
+            "precision": 0.6175710594315246,
+            "recall": 0.615979381443299,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6200758980236177,
+            "precision": 0.6103496244138459,
+            "recall": 0.6441401585375593,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6012121212121212,
+            "precision": 0.6595744680851063,
+            "recall": 0.5523385300668151,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6148155993086568,
+            "precision": 0.6238155616724818,
+            "recall": 0.6162790697674418,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6153100775193798,
+        "balanced_accuracy": 0.6423473237538858,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            230,
+            113,
+            45
+          ],
+          [
+            118,
+            256,
+            75
+          ],
+          [
+            22,
+            24,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6190591823742927,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6153100775193798,
+          "blue": {
+            "f1-score": 0.6068601583113457,
+            "precision": 0.6216216216216216,
+            "recall": 0.5927835051546392,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6190591823742927,
+            "precision": 0.6089748194802254,
+            "recall": 0.6423473237538858,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6080760095011877,
+            "precision": 0.6513994910941476,
+            "recall": 0.5701559020044543,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.614074552961582,
+            "precision": 0.621781698746917,
+            "recall": 0.6153100775193798,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "parameters": {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6153100775193798,
+        "balanced_accuracy": 0.6431643359765418,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            237,
+            106,
+            45
+          ],
+          [
+            125,
+            249,
+            75
+          ],
+          [
+            22,
+            24,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6192267639927876,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6153100775193798,
+          "blue": {
+            "f1-score": 0.6139896373056994,
+            "precision": 0.6171875,
+            "recall": 0.6108247422680413,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6192267639927876,
+            "precision": 0.6093609767192083,
+            "recall": 0.6431643359765418,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6422413793103449,
+            "precision": 0.5539033457249071,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6014492753623188,
+            "precision": 0.6569920844327177,
+            "recall": 0.5545657015590201,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6138718729436141,
+            "precision": 0.6225478181459759,
+            "recall": 0.6153100775193798,
+            "support": 1032.0
+          }
+        }
+      }
+    }
+  ],
+  "selected_id": "model_04",
+  "selection_rule": "validation balanced accuracy, macro F1, then logistic/forest/KNN exact tie preference",
+  "split_sha256": "9baef5d341308dcbb4b4734636f88d6fe61bc0dbb5842e6819f78def0a21b308",
+  "synthetic": false
+}

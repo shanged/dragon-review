@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dragon review — check one dragon at a time</title>
+<style>
+body{font:17px/1.5 system-ui;max-width:1050px;margin:28px auto;padding:0 20px;background:#f1f5f9;color:#172033}
+h1{font-size:30px;line-height:1.2}h2{margin:0 0 12px}h3{font-size:19px}section{background:white;padding:24px;border:1px solid #cbd5e1;border-radius:14px;margin:20px 0}
+button,select,input,textarea{font:inherit;padding:10px;margin:7px 0;border:1px solid #94a3b8;border-radius:7px}button{cursor:pointer;background:#e2e8f0}button.primary{background:#1d4ed8;color:white;border-color:#1d4ed8}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #e2e8f0;text-align:left;padding:12px 8px}th{font-size:14px;color:#475569}label{display:block;font-weight:600;margin:16px 0 4px}textarea{width:95%;font-weight:400}small,.muted{color:#475569;font-size:14px}.cards{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.card{background:#f1f5f9;padding:14px;min-width:160px;flex:1;border-radius:10px}.card b{display:block;font-size:25px}.blue{color:#1d4ed8;font-weight:700}.red{color:#b91c1c;font-weight:700}.guide{background:#eff6ff;border-left:4px solid #2563eb;padding:14px;margin:16px 0}.marker{background:#f8fafc}.top{display:flex;gap:20px;align-items:center;flex-wrap:wrap}details{margin:18px 0}summary{cursor:pointer;font-weight:600}p{margin:10px 0}.check{border-top:1px solid #e2e8f0;padding-top:12px;margin-top:18px}#progress{font-weight:600}
+</style>
+<h1>Check one dragon at a time</h1>
+<p>Help check the training labels. You are reading recorded game events, <strong>not judging the model’s prediction</strong>.</p>
+<details><summary>What am I checking?</summary><section>
+<p><b>1. Check whether we can use this example.</b> We need a snapshot at/before spawn that is no more than 60 seconds old, and the game must continue through the whole two-minute window. If either fails, choose <b>Excluded</b>—even if someone captured the dragon early.</p>
+<p><b>2. Otherwise, check who captured this dragon within the window.</b> Choose Blue, Red, or Neither. A capture exactly at the deadline counts; a later capture does not.</p>
+<p><b>3. Check our assumed spawn time.</b> First dragon: 5:00. Later dragons: five minutes after the preceding dragon capture. Stop elemental dragons after either team has four captures. These are inferred times; the log does not directly observe each spawn.</p>
+<p>Record discrepancies in notes. Do not change your answer merely to agree with the software. The full game log is available under “Full evidence”.</p>
+</section></details>
+<div class="top"><label>Your name<br><input id="reviewer" placeholder="Enter your name first" autocomplete="name"></label><label>Review case<br><select id="picker"></select></label><span id="progress"></span></div>
+<section id="evidence"></section>
+<section><h2>Your checks for this dragon</h2>
+<div class="check"><label>1. Which outcome should this example have?</label><p class="muted">Use Excluded if the game ends too early or the snapshot is too old. Otherwise choose the team that captured this dragon within the shown window.</p>
+<select id="answer"><option value="">Choose your answer…</option><option value="blue">Blue captured it within two minutes</option><option value="red">Red captured it within two minutes</option><option value="neither">Neither team captured it within two minutes</option><option value="excluded">Excluded — not enough follow-up or snapshot too old</option></select></div>
+<div class="check"><label>2. Was the snapshot at/before spawn and no more than 60 seconds old?</label><select id="snapshot"><option value="">Choose…</option><option value="yes">Yes — snapshot timing is valid</option><option value="no">No — snapshot timing is invalid</option></select><p class="muted">This asks only about the snapshot. You can answer Yes here even if the game ended too early.</p></div>
+<div class="check"><label>3. Does the assumed spawn time follow the dragon timing rules?</label><select id="timing"><option value="">Choose…</option><option value="yes">Yes — the event sequence fits</option><option value="no">No — I found a timing problem</option></select></div>
+<label>Notes or anything unclear<textarea id="notes" rows="3" placeholder="For example: guided first case, suspicious timing, or disagreement with the automated label."></textarea></label>
+<button id="next" class="primary">Save and go to next case</button> <button id="export">Export my answers CSV</button>
+<p id="saving" class="muted">Export before closing or switching browsers.</p></section>
+<script>
+const packet=__PACKET__;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const storageKey='dragon-review-'+packet.packet_sha256;
+let answers={},current=0;
+try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}');answers=saved.answers||{};current=Math.max(0,Math.min(saved.current||0,packet.cases.length-1));$('reviewer').value=saved.reviewer||''}catch(e){}
+function clock(ms){if(ms===null||ms===undefined)return 'Not recorded';const n=Math.round(ms),m=Math.floor(n/60000),s=Math.floor(n%60000/1000),tail=n%1000;return m+':'+String(s).padStart(2,'0')+(tail?'.'+String(tail).padStart(3,'0'):'')}
+function team(e,c){const t=[100,200].includes(e.killerTeamId)?e.killerTeamId:c.participant_teams[e.killerId];return t===100?'<span class="blue">Blue team</span>':t===200?'<span class="red">Red team</span>':'Team not recorded'}
+function dragon(e){return ({AIR_DRAGON:'Cloud dragon',WATER_DRAGON:'Ocean dragon',EARTH_DRAGON:'Mountain dragon',FIRE_DRAGON:'Infernal dragon',HEXTECH_DRAGON:'Hextech dragon',CHEMTECH_DRAGON:'Chemtech dragon',ELDER_DRAGON:'Elder dragon'})[e.monsterSubType]||'Dragon'}
+function eventRow(e,c,context=''){return '<tr><td>'+esc(clock(e.timestamp))+'</td><td>'+(e.type==='GAME_END'?'Game ended':team(e,c)+' captured '+esc(dragon(e)))+'</td><td>'+esc(context)+'</td></tr>'}
+function progress(){$('progress').textContent=Object.values(answers).filter(a=>a.expected_label&&a.snapshot_valid&&a.timing_rule_valid&&a.reviewer).length+' / '+packet.cases.length+' cases answered'}
+function save(){answers[packet.cases[current].case_id]={expected_label:$('answer').value,snapshot_valid:$('snapshot').value,timing_rule_valid:$('timing').value,notes:$('notes').value,reviewer:$('reviewer').value};try{localStorage.setItem(storageKey,JSON.stringify({answers,current,reviewer:$('reviewer').value}));$('saving').textContent='Saved in this browser when available. Export a CSV backup before closing or switching browsers.'}catch(e){$('saving').textContent='This browser cannot save locally. Export answers before closing.'}progress()}
+packet.cases.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=c.case_id+' — dragon #'+c.spawn_index;$('picker').append(o)});
+function show(i){current=i;$('picker').value=i;const c=packet.cases[i],a=answers[c.case_id]||{};$('answer').value=a.expected_label||'';$('snapshot').value=a.snapshot_valid||'';$('timing').value=a.timing_rule_valid||'';$('notes').value=a.notes||'';
+const kills=c.events.filter(e=>e.type==='ELITE_MONSTER_KILL'),previous=kills.filter(e=>e.timestamp<c.spawn_ms).slice(-1)[0],next=kills.find(e=>e.timestamp>=c.spawn_ms),end=c.events.find(e=>e.type==='GAME_END');
+const near=[];if(previous)near.push({time:previous.timestamp,html:eventRow(previous,c,'Previous dragon — used to infer this spawn')});
+near.push({time:c.spawn_ms,html:'<tr class="marker"><td>'+esc(clock(c.spawn_ms))+'</td><td><b>Assumed spawn of dragon #'+c.spawn_index+'</b></td><td>Start of this example</td></tr>'});
+if(next)near.push({time:next.timestamp,html:eventRow(next,c,'Next recorded dragon capture')});
+if(end)near.push({time:end.timestamp,html:eventRow(end,c,'Check whether the full window is observed')});
+near.push({time:c.horizon_end_ms,html:'<tr class="marker"><td>'+esc(clock(c.horizon_end_ms))+'</td><td><b>Two-minute deadline</b></td><td>End of this example’s outcome window</td></tr>'});near.sort((a,b)=>a.time-b.time);
+const basis=previous?'Previous dragon was captured at <b>'+esc(clock(previous.timestamp))+'</b>. Adding five minutes gives the assumed spawn shown above.':'This is the first dragon, so the assumed spawn is <b>5:00</b>.';
+$('evidence').innerHTML='<h2>'+esc(c.case_id)+' · You are checking dragon #'+c.spawn_index+'</h2><p>Look only at this dragon’s window. Earlier captures are background evidence.</p><div class="cards"><div class="card">Assumed spawn<b>'+esc(clock(c.spawn_ms))+'</b></div><div class="card">Two-minute deadline<b>'+esc(clock(c.horizon_end_ms))+'</b></div><div class="card">Game observed through<b>'+esc(clock(c.observed_end_ms))+'</b></div></div><p><b>Snapshot:</b> '+esc(clock(c.snapshot_ms))+' — '+(c.snapshot_age_ms===null?'age unknown':(c.snapshot_age_ms/1000).toFixed(1)+' seconds before spawn')+'. Maximum allowed age: 60 seconds.</p><div class="guide">'+basis+'</div><h3>Events relevant to this dragon</h3><p class="muted">Times are game-clock times. Extra decimal digits preserve the exact event time near boundaries.</p><table><tr><th>Game time</th><th>What happened</th><th>Why it is shown</th></tr>'+near.map(x=>x.html).join('')+'</table><details><summary>Full evidence and technical details</summary><p>Match '+esc(c.match_id)+' · patch '+esc(c.patch)+'</p><p>Participant numbers → teams: '+esc(JSON.stringify(c.participant_teams))+' (100 = Blue, 200 = Red).</p><table><tr><th>Game time</th><th>Event</th><th>Raw milliseconds</th></tr>'+c.events.map(e=>'<tr><td>'+esc(clock(e.timestamp))+'</td><td>'+(e.type==='GAME_END'?'Game ended':team(e,c)+' captured '+esc(dragon(e)))+'</td><td>'+esc(e.timestamp)+'</td></tr>').join('')+'</table></details><details><summary>After answering: compare with the automated label</summary><p><b>'+esc(({blue:'Blue',red:'Red',neither:'Neither',excluded:'Excluded'})[c.automated_answer])+'</b> '+esc(c.exclusion_reason?('— '+c.exclusion_reason.replaceAll('_',' ')):'')+'</p></details>';
+progress()}
+$('picker').onchange=()=>{const i=Number($('picker').value);save();show(i)};$('next').onclick=()=>{save();show(Math.min(current+1,packet.cases.length-1))};
+['answer','snapshot','timing','notes','reviewer'].forEach(id=>$(id).onchange=save);
+$('export').onclick=()=>{save();const fields=['case_id','expected_label','snapshot_valid','timing_rule_valid','reviewer','notes'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';const rows=[fields,...packet.cases.map(c=>fields.map(k=>k==='case_id'?c.case_id:(answers[c.case_id]||{})[k]))];const blob=new Blob(['\ufeff'+rows.map(r=>r.map(q).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='human-review-responses.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)};
+show(current);
+</script></html>

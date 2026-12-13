@@ -1,0 +1,123 @@
+{
+  "caveat": "Descriptive validation slices, different class composition, no causal or controlled freshness comparison.",
+  "dataset_sha256": "a09f86ef11f8d8b75261cbae7d5a2f268b74cb410c495759ffe455355a372ac1",
+  "run": "artifacts/expanded-jungler-development-v1",
+  "slices": {
+    "first": {
+      "accuracy": 0.5580524344569289,
+      "counts": {
+        "blue": 45,
+        "neither": 149,
+        "red": 73
+      },
+      "errors": 118,
+      "n": 267
+    },
+    "later": {
+      "accuracy": 0.6679738562091503,
+      "counts": {
+        "blue": 343,
+        "neither": 46,
+        "red": 376
+      },
+      "errors": 254,
+      "n": 765
+    },
+    "snapshot_20_to_40s": {
+      "accuracy": 0.684,
+      "counts": {
+        "blue": 118,
+        "neither": 14,
+        "red": 118
+      },
+      "errors": 79,
+      "n": 250
+    },
+    "snapshot_at_least_40s": {
+      "accuracy": 0.6185770750988142,
+      "counts": {
+        "blue": 149,
+        "neither": 158,
+        "red": 199
+      },
+      "errors": 193,
+      "n": 506
+    },
+    "snapshot_under_20s": {
+      "accuracy": 0.6376811594202898,
+      "counts": {
+        "blue": 121,
+        "neither": 23,
+        "red": 132
+      },
+      "errors": 100,
+      "n": 276
+    }
+  },
+  "validation_metrics": {
+    "accuracy": 0.6395348837209303,
+    "balanced_accuracy": 0.6666425875458547,
+    "class_counts": {
+      "blue": 388,
+      "neither": 195,
+      "red": 449
+    },
+    "confusion_matrix": [
+      [
+        246,
+        91,
+        51
+      ],
+      [
+        112,
+        261,
+        76
+      ],
+      [
+        22,
+        20,
+        153
+      ]
+    ],
+    "label_order": [
+      "blue",
+      "red",
+      "neither"
+    ],
+    "macro_f1": 0.6402151713785073,
+    "n": 1032,
+    "per_class": {
+      "accuracy": 0.6395348837209303,
+      "blue": {
+        "f1-score": 0.640625,
+        "precision": 0.6473684210526316,
+        "recall": 0.634020618556701,
+        "support": 388.0
+      },
+      "macro avg": {
+        "f1-score": 0.6402151713785073,
+        "precision": 0.6318032985690031,
+        "recall": 0.6666425875458547,
+        "support": 1032.0
+      },
+      "neither": {
+        "f1-score": 0.6442105263157895,
+        "precision": 0.5464285714285714,
+        "recall": 0.7846153846153846,
+        "support": 195.0
+      },
+      "red": {
+        "f1-score": 0.6358099878197321,
+        "precision": 0.7016129032258065,
+        "recall": 0.5812917594654788,
+        "support": 449.0
+      },
+      "weighted avg": {
+        "f1-score": 0.6392075941498436,
+        "precision": 0.6518960390943602,
+        "recall": 0.6395348837209303,
+        "support": 1032.0
+      }
+    }
+  }
+}

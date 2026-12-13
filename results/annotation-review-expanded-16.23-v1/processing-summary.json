@@ -1,0 +1,74 @@
+{
+  "cohorts": {
+    "train": {
+      "class_counts": {
+        "blue": 1123,
+        "neither": 563,
+        "red": 1342
+      },
+      "matches": 798,
+      "opportunities": 3028
+    },
+    "validation": {
+      "class_counts": {
+        "blue": 388,
+        "neither": 195,
+        "red": 449
+      },
+      "matches": 267,
+      "opportunities": 1032
+    }
+  },
+  "dataset_sha256": "b9c0d7eff2120ab68e84c8c183f345c10686cdea4d7d041e7e32f2a5828d511f",
+  "development_only": true,
+  "excluded_matches": [
+    {
+      "match_id": "NA1_5682355230",
+      "reason": "[Errno 2] No such file or directory: 'data\\\\raw\\\\NA1_5682355230\\\\timeline.json'"
+    },
+    {
+      "match_id": "NA1_5685114674",
+      "reason": "Quarantined: Explicit killerTeamId exists but killerId=0 prevents independent roster-based credit confirmation; excluded pending human review."
+    },
+    {
+      "match_id": "NA1_5689463890",
+      "reason": "Quarantined: Explicit killerTeamId exists but killerId=0 prevents independent roster-based credit confirmation; excluded pending human review."
+    }
+  ],
+  "exclusion_reasons": {
+    "Pre-spawn snapshot too old": 2,
+    "incomplete_horizon": 311
+  },
+  "feature_count": 33,
+  "human_review_completed": false,
+  "snapshot_seconds": {
+    "all": {
+      "mean": 37.67223596059113,
+      "median": 40.4835,
+      "n": 4060
+    },
+    "first": {
+      "mean": 59.93299718309859,
+      "median": 59.933,
+      "n": 1065
+    },
+    "later": {
+      "mean": 29.756472787979966,
+      "median": 29.742,
+      "n": 2995
+    }
+  },
+  "summary": {
+    "cached_matches": 1245,
+    "class_counts": {
+      "blue": 1511,
+      "neither": 758,
+      "red": 1791
+    },
+    "examples": 4060,
+    "excluded_matches": 3,
+    "excluded_opportunities": 313,
+    "outside_collection_window": 150,
+    "usable_matches": 1065
+  }
+}

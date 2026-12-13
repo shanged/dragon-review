@@ -1,0 +1,19 @@
+{
+  "pdf": "output\\pdf\\dragon_control_lab_study_v1.pdf",
+  "pages": 14,
+  "sha256": "e7fa7c30ea0d97308e2ac1be338a144b1588f791f78a4a11d4a1e3e17a1edb40",
+  "visual_review": "All 14 pages reviewed; changed pages 7, 11 and 14 re-rendered and rechecked.",
+  "software_tests": {
+    "passed": 88,
+    "failed": 0
+  },
+  "statistical_checks": [
+    "input hashes match frozen results",
+    "independent metric estimates match released results",
+    "class contributions sum to primary difference",
+    "confidence bins sum to 524",
+    "all 138 first-dragon predictions are neither"
+  ],
+  "frozen_protocol_valid": true,
+  "no_refit_or_reselection": true
+}

@@ -1,0 +1,1782 @@
+{
+  "case_examples": [
+    {
+      "audit": {
+        "acquisition_ms": 604597,
+        "acquisition_team": 200,
+        "eligible": true,
+        "exclusion_reason": null,
+        "horizon_end_ms": 420000,
+        "label": "neither",
+        "match_id": "NA1_5692023583",
+        "review_only": false,
+        "rule_version": "sr-16.23-development-v1",
+        "spawn_index": 1,
+        "spawn_ms": 300000
+      },
+      "prediction": {
+        "actual": "neither",
+        "game_start_ms": 1796431106320,
+        "match_id": "NA1_5692023583",
+        "model": "model_04",
+        "prediction": "neither",
+        "probabilities": {
+          "blue": 0.0770553356271618,
+          "neither": 0.6764823011951889,
+          "red": 0.24646236317764922
+        },
+        "snapshot_age_ms": 59958,
+        "spawn_index": 1,
+        "synthetic_model": false
+      },
+      "row": {
+        "baseline_gold_diff": -1172,
+        "feature_groups": {
+          "blue_gold": "economy",
+          "blue_jungler_identified": "jungler",
+          "blue_jungler_level": "jungler",
+          "blue_jungler_xp": "jungler",
+          "blue_mean_pit_distance": "positioning",
+          "blue_min_pit_distance": "positioning",
+          "blue_near_pit_count": "positioning",
+          "blue_nearest_two_mean": "positioning",
+          "blue_prior_dragons": "context",
+          "blue_prior_kills": "context",
+          "blue_prior_towers": "context",
+          "blue_snapshot_alive": "availability",
+          "blue_xp": "economy",
+          "both_junglers_identified": "jungler",
+          "game_minutes": "context",
+          "gold_diff": "economy",
+          "jungler_level_diff": "jungler",
+          "jungler_xp_diff": "jungler",
+          "mean_pit_distance_diff": "positioning",
+          "min_pit_distance_diff": "positioning",
+          "near_pit_count_diff": "positioning",
+          "nearest_two_mean_diff": "positioning",
+          "prior_dragons_diff": "context",
+          "prior_kills_diff": "context",
+          "prior_towers_diff": "context",
+          "red_gold": "economy",
+          "red_jungler_identified": "jungler",
+          "red_jungler_level": "jungler",
+          "red_jungler_xp": "jungler",
+          "red_mean_pit_distance": "positioning",
+          "red_min_pit_distance": "positioning",
+          "red_near_pit_count": "positioning",
+          "red_nearest_two_mean": "positioning",
+          "red_prior_dragons": "context",
+          "red_prior_kills": "context",
+          "red_prior_towers": "context",
+          "red_snapshot_alive": "availability",
+          "red_xp": "economy",
+          "relative_gold_diff": "economy",
+          "snapshot_alive_diff": "availability",
+          "spawn_index": "context",
+          "xp_diff": "economy"
+        },
+        "features": {
+          "blue_gold": 6414,
+          "blue_jungler_identified": 1,
+          "blue_jungler_level": 4,
+          "blue_jungler_xp": 1294,
+          "blue_mean_pit_distance": 4832.173779008166,
+          "blue_min_pit_distance": 1429.3064751829818,
+          "blue_near_pit_count": 1,
+          "blue_nearest_two_mean": 2322.1196447054936,
+          "blue_prior_dragons": 0,
+          "blue_prior_kills": 0,
+          "blue_prior_towers": 0,
+          "blue_snapshot_alive": 5,
+          "blue_xp": 5917,
+          "both_junglers_identified": 1,
+          "game_minutes": 5.0,
+          "gold_diff": -1172,
+          "jungler_level_diff": 0,
+          "jungler_xp_diff": -11,
+          "mean_pit_distance_diff": -205.49243367723557,
+          "min_pit_distance_diff": -1488.4119827906454,
+          "near_pit_count_diff": 1,
+          "nearest_two_mean_diff": -607.8056093121477,
+          "prior_dragons_diff": 0,
+          "prior_kills_diff": -3,
+          "prior_towers_diff": 0,
+          "red_gold": 7586,
+          "red_jungler_identified": 1,
+          "red_jungler_level": 4,
+          "red_jungler_xp": 1305,
+          "red_mean_pit_distance": 5037.666212685402,
+          "red_min_pit_distance": 2917.718457973627,
+          "red_near_pit_count": 0,
+          "red_nearest_two_mean": 2929.9252540176412,
+          "red_prior_dragons": 0,
+          "red_prior_kills": 3,
+          "red_prior_towers": 0,
+          "red_snapshot_alive": 5,
+          "red_xp": 6952,
+          "relative_gold_diff": -0.08371428571428571,
+          "snapshot_alive_diff": 0,
+          "spawn_index": 1,
+          "xp_diff": -1035
+        },
+        "game_start_ms": 1796431106320,
+        "label": "neither",
+        "match_id": "NA1_5692023583",
+        "patch": "16.23.841.8428",
+        "snapshot_age_ms": 59958,
+        "snapshot_ms": 240042,
+        "source_sha256": "bbc0324e74027c15139dba428772e69d555ff5aafb5ea9036fcb58cf2405efed",
+        "spawn_index": 1,
+        "spawn_ms": 300000
+      },
+      "selection": "first_no_capture"
+    },
+    {
+      "audit": {
+        "acquisition_ms": 348383,
+        "acquisition_team": 100,
+        "eligible": true,
+        "exclusion_reason": null,
+        "horizon_end_ms": 420000,
+        "label": "blue",
+        "match_id": "NA1_5692070485",
+        "review_only": false,
+        "rule_version": "sr-16.23-development-v1",
+        "spawn_index": 1,
+        "spawn_ms": 300000
+      },
+      "prediction": {
+        "actual": "blue",
+        "game_start_ms": 1796434810433,
+        "match_id": "NA1_5692070485",
+        "model": "model_04",
+        "prediction": "neither",
+        "probabilities": {
+          "blue": 0.0949438876679332,
+          "neither": 0.7521557846726759,
+          "red": 0.15290032765939088
+        },
+        "snapshot_age_ms": 59944,
+        "spawn_index": 1,
+        "synthetic_model": false
+      },
+      "row": {
+        "baseline_gold_diff": -66,
+        "feature_groups": {
+          "blue_gold": "economy",
+          "blue_jungler_identified": "jungler",
+          "blue_jungler_level": "jungler",
+          "blue_jungler_xp": "jungler",
+          "blue_mean_pit_distance": "positioning",
+          "blue_min_pit_distance": "positioning",
+          "blue_near_pit_count": "positioning",
+          "blue_nearest_two_mean": "positioning",
+          "blue_prior_dragons": "context",
+          "blue_prior_kills": "context",
+          "blue_prior_towers": "context",
+          "blue_snapshot_alive": "availability",
+          "blue_xp": "economy",
+          "both_junglers_identified": "jungler",
+          "game_minutes": "context",
+          "gold_diff": "economy",
+          "jungler_level_diff": "jungler",
+          "jungler_xp_diff": "jungler",
+          "mean_pit_distance_diff": "positioning",
+          "min_pit_distance_diff": "positioning",
+          "near_pit_count_diff": "positioning",
+          "nearest_two_mean_diff": "positioning",
+          "prior_dragons_diff": "context",
+          "prior_kills_diff": "context",
+          "prior_towers_diff": "context",
+          "red_gold": "economy",
+          "red_jungler_identified": "jungler",
+          "red_jungler_level": "jungler",
+          "red_jungler_xp": "jungler",
+          "red_mean_pit_distance": "positioning",
+          "red_min_pit_distance": "positioning",
+          "red_near_pit_count": "positioning",
+          "red_nearest_two_mean": "positioning",
+          "red_prior_dragons": "context",
+          "red_prior_kills": "context",
+          "red_prior_towers": "context",
+          "red_snapshot_alive": "availability",
+          "red_xp": "economy",
+          "relative_gold_diff": "economy",
+          "snapshot_alive_diff": "availability",
+          "spawn_index": "context",
+          "xp_diff": "economy"
+        },
+        "features": {
+          "blue_gold": 7338,
+          "blue_jungler_identified": 1,
+          "blue_jungler_level": 4,
+          "blue_jungler_xp": 1622,
+          "blue_mean_pit_distance": 7515.412669007899,
+          "blue_min_pit_distance": 3777.630209536132,
+          "blue_near_pit_count": 0,
+          "blue_nearest_two_mean": 3997.6167787051863,
+          "blue_prior_dragons": 0,
+          "blue_prior_kills": 4,
+          "blue_prior_towers": 0,
+          "blue_snapshot_alive": 5,
+          "blue_xp": 6927,
+          "both_junglers_identified": 1,
+          "game_minutes": 5.0,
+          "gold_diff": -66,
+          "jungler_level_diff": 0,
+          "jungler_xp_diff": 140,
+          "mean_pit_distance_diff": 2043.5427869432015,
+          "min_pit_distance_diff": -88.45126917069956,
+          "near_pit_count_diff": 0,
+          "nearest_two_mean_diff": 60.83123274589934,
+          "prior_dragons_diff": 0,
+          "prior_kills_diff": 2,
+          "prior_towers_diff": 0,
+          "red_gold": 7404,
+          "red_jungler_identified": 1,
+          "red_jungler_level": 4,
+          "red_jungler_xp": 1482,
+          "red_mean_pit_distance": 5471.869882064698,
+          "red_min_pit_distance": 3866.0814787068316,
+          "red_near_pit_count": 0,
+          "red_nearest_two_mean": 3936.785545959287,
+          "red_prior_dragons": 0,
+          "red_prior_kills": 2,
+          "red_prior_towers": 0,
+          "red_snapshot_alive": 5,
+          "red_xp": 6564,
+          "relative_gold_diff": -0.004477004477004477,
+          "snapshot_alive_diff": 0,
+          "spawn_index": 1,
+          "xp_diff": 363
+        },
+        "game_start_ms": 1796434810433,
+        "label": "blue",
+        "match_id": "NA1_5692070485",
+        "patch": "16.23.841.8428",
+        "snapshot_age_ms": 59944,
+        "snapshot_ms": 240056,
+        "source_sha256": "2a4fc81ba0d730ad8c4b7d1a86a736926cbfd7c4c5e7dde4681200b71f77885b",
+        "spawn_index": 1,
+        "spawn_ms": 300000
+      },
+      "selection": "first_captured_but_predicted_neither"
+    },
+    {
+      "audit": {
+        "acquisition_ms": 788918,
+        "acquisition_team": 200,
+        "eligible": true,
+        "exclusion_reason": null,
+        "horizon_end_ms": 871359,
+        "label": "red",
+        "match_id": "NA1_5692054946",
+        "review_only": false,
+        "rule_version": "sr-16.23-development-v1",
+        "spawn_index": 2,
+        "spawn_ms": 751359
+      },
+      "prediction": {
+        "actual": "red",
+        "game_start_ms": 1796432957193,
+        "match_id": "NA1_5692054946",
+        "model": "model_04",
+        "prediction": "blue",
+        "probabilities": {
+          "blue": 0.4449666943587746,
+          "neither": 0.12478855594377798,
+          "red": 0.4302447496974474
+        },
+        "snapshot_age_ms": 31184,
+        "spawn_index": 2,
+        "synthetic_model": false
+      },
+      "row": {
+        "baseline_gold_diff": 964,
+        "feature_groups": {
+          "blue_gold": "economy",
+          "blue_jungler_identified": "jungler",
+          "blue_jungler_level": "jungler",
+          "blue_jungler_xp": "jungler",
+          "blue_mean_pit_distance": "positioning",
+          "blue_min_pit_distance": "positioning",
+          "blue_near_pit_count": "positioning",
+          "blue_nearest_two_mean": "positioning",
+          "blue_prior_dragons": "context",
+          "blue_prior_kills": "context",
+          "blue_prior_towers": "context",
+          "blue_snapshot_alive": "availability",
+          "blue_xp": "economy",
+          "both_junglers_identified": "jungler",
+          "game_minutes": "context",
+          "gold_diff": "economy",
+          "jungler_level_diff": "jungler",
+          "jungler_xp_diff": "jungler",
+          "mean_pit_distance_diff": "positioning",
+          "min_pit_distance_diff": "positioning",
+          "near_pit_count_diff": "positioning",
+          "nearest_two_mean_diff": "positioning",
+          "prior_dragons_diff": "context",
+          "prior_kills_diff": "context",
+          "prior_towers_diff": "context",
+          "red_gold": "economy",
+          "red_jungler_identified": "jungler",
+          "red_jungler_level": "jungler",
+          "red_jungler_xp": "jungler",
+          "red_mean_pit_distance": "positioning",
+          "red_min_pit_distance": "positioning",
+          "red_near_pit_count": "positioning",
+          "red_nearest_two_mean": "positioning",
+          "red_prior_dragons": "context",
+          "red_prior_kills": "context",
+          "red_prior_towers": "context",
+          "red_snapshot_alive": "availability",
+          "red_xp": "economy",
+          "relative_gold_diff": "economy",
+          "snapshot_alive_diff": "availability",
+          "spawn_index": "context",
+          "xp_diff": "economy"
+        },
+        "features": {
+          "blue_gold": 22944,
+          "blue_jungler_identified": 1,
+          "blue_jungler_level": 9,
+          "blue_jungler_xp": 5697,
+          "blue_mean_pit_distance": 5356.818670332772,
+          "blue_min_pit_distance": 1965.6869028408364,
+          "blue_near_pit_count": 1,
+          "blue_nearest_two_mean": 3128.844849369637,
+          "blue_prior_dragons": 0,
+          "blue_prior_kills": 8,
+          "blue_prior_towers": 0,
+          "blue_snapshot_alive": 4,
+          "blue_xp": 26292,
+          "both_junglers_identified": 1,
+          "game_minutes": 12.52265,
+          "gold_diff": 964,
+          "jungler_level_diff": 0,
+          "jungler_xp_diff": 233,
+          "mean_pit_distance_diff": -1201.4078613649226,
+          "min_pit_distance_diff": -1382.8812986446883,
+          "near_pit_count_diff": 1,
+          "nearest_two_mean_diff": -317.5577575684647,
+          "prior_dragons_diff": -1,
+          "prior_kills_diff": 0,
+          "prior_towers_diff": 0,
+          "red_gold": 21980,
+          "red_jungler_identified": 1,
+          "red_jungler_level": 9,
+          "red_jungler_xp": 5464,
+          "red_mean_pit_distance": 6558.226531697695,
+          "red_min_pit_distance": 3348.5682014855247,
+          "red_near_pit_count": 0,
+          "red_nearest_two_mean": 3446.4026069381016,
+          "red_prior_dragons": 1,
+          "red_prior_kills": 8,
+          "red_prior_towers": 0,
+          "red_snapshot_alive": 5,
+          "red_xp": 26410,
+          "relative_gold_diff": 0.02145846318226338,
+          "snapshot_alive_diff": -1,
+          "spawn_index": 2,
+          "xp_diff": -118
+        },
+        "game_start_ms": 1796432957193,
+        "label": "red",
+        "match_id": "NA1_5692054946",
+        "patch": "16.23.841.8428",
+        "snapshot_age_ms": 31184,
+        "snapshot_ms": 720175,
+        "source_sha256": "7a75ecf4dd3594f7c8cbf155835ede79a744ef4f1402e84b2efcecec98744347",
+        "spawn_index": 2,
+        "spawn_ms": 751359
+      },
+      "selection": "later_wrong_team"
+    },
+    {
+      "audit": {
+        "acquisition_ms": 805482,
+        "acquisition_team": 100,
+        "eligible": true,
+        "exclusion_reason": null,
+        "horizon_end_ms": 793979,
+        "label": "neither",
+        "match_id": "NA1_5692247041",
+        "review_only": false,
+        "rule_version": "sr-16.23-development-v1",
+        "spawn_index": 2,
+        "spawn_ms": 673979
+      },
+      "prediction": {
+        "actual": "neither",
+        "game_start_ms": 1796445928221,
+        "match_id": "NA1_5692247041",
+        "model": "model_04",
+        "prediction": "blue",
+        "probabilities": {
+          "blue": 0.6598249276793171,
+          "neither": 0.2326803155544206,
+          "red": 0.10749475676626231
+        },
+        "snapshot_age_ms": 13788,
+        "spawn_index": 2,
+        "synthetic_model": false
+      },
+      "row": {
+        "baseline_gold_diff": 3781,
+        "feature_groups": {
+          "blue_gold": "economy",
+          "blue_jungler_identified": "jungler",
+          "blue_jungler_level": "jungler",
+          "blue_jungler_xp": "jungler",
+          "blue_mean_pit_distance": "positioning",
+          "blue_min_pit_distance": "positioning",
+          "blue_near_pit_count": "positioning",
+          "blue_nearest_two_mean": "positioning",
+          "blue_prior_dragons": "context",
+          "blue_prior_kills": "context",
+          "blue_prior_towers": "context",
+          "blue_snapshot_alive": "availability",
+          "blue_xp": "economy",
+          "both_junglers_identified": "jungler",
+          "game_minutes": "context",
+          "gold_diff": "economy",
+          "jungler_level_diff": "jungler",
+          "jungler_xp_diff": "jungler",
+          "mean_pit_distance_diff": "positioning",
+          "min_pit_distance_diff": "positioning",
+          "near_pit_count_diff": "positioning",
+          "nearest_two_mean_diff": "positioning",
+          "prior_dragons_diff": "context",
+          "prior_kills_diff": "context",
+          "prior_towers_diff": "context",
+          "red_gold": "economy",
+          "red_jungler_identified": "jungler",
+          "red_jungler_level": "jungler",
+          "red_jungler_xp": "jungler",
+          "red_mean_pit_distance": "positioning",
+          "red_min_pit_distance": "positioning",
+          "red_near_pit_count": "positioning",
+          "red_nearest_two_mean": "positioning",
+          "red_prior_dragons": "context",
+          "red_prior_kills": "context",
+          "red_prior_towers": "context",
+          "red_snapshot_alive": "availability",
+          "red_xp": "economy",
+          "relative_gold_diff": "economy",
+          "snapshot_alive_diff": "availability",
+          "spawn_index": "context",
+          "xp_diff": "economy"
+        },
+        "features": {
+          "blue_gold": 20908,
+          "blue_jungler_identified": 1,
+          "blue_jungler_level": 8,
+          "blue_jungler_xp": 4580,
+          "blue_mean_pit_distance": 5171.21015982445,
+          "blue_min_pit_distance": 1432.7386363185715,
+          "blue_near_pit_count": 2,
+          "blue_nearest_two_mean": 1758.0518513717805,
+          "blue_prior_dragons": 1,
+          "blue_prior_kills": 9,
+          "blue_prior_towers": 0,
+          "blue_snapshot_alive": 5,
+          "blue_xp": 24072,
+          "both_junglers_identified": 1,
+          "game_minutes": 11.232983333333333,
+          "gold_diff": 3781,
+          "jungler_level_diff": 1,
+          "jungler_xp_diff": 710,
+          "mean_pit_distance_diff": -2255.057959497899,
+          "min_pit_distance_diff": -908.2647810219501,
+          "near_pit_count_diff": 1,
+          "nearest_two_mean_diff": -1593.4441259750395,
+          "prior_dragons_diff": 1,
+          "prior_kills_diff": 6,
+          "prior_towers_diff": 0,
+          "red_gold": 17127,
+          "red_jungler_identified": 1,
+          "red_jungler_level": 7,
+          "red_jungler_xp": 3870,
+          "red_mean_pit_distance": 7426.268119322349,
+          "red_min_pit_distance": 2341.0034173405215,
+          "red_near_pit_count": 1,
+          "red_nearest_two_mean": 3351.49597734682,
+          "red_prior_dragons": 0,
+          "red_prior_kills": 3,
+          "red_prior_towers": 0,
+          "red_snapshot_alive": 5,
+          "red_xp": 20796,
+          "relative_gold_diff": 0.09940843959510977,
+          "snapshot_alive_diff": 0,
+          "spawn_index": 2,
+          "xp_diff": 3276
+        },
+        "game_start_ms": 1796445928221,
+        "label": "neither",
+        "match_id": "NA1_5692247041",
+        "patch": "16.23.841.8428",
+        "snapshot_age_ms": 13788,
+        "snapshot_ms": 660191,
+        "source_sha256": "745487a94812f0e51cd61efe15d0d39b4383aa4630f51d8d447a982c1c5fd651",
+        "spawn_index": 2,
+        "spawn_ms": 673979
+      },
+      "selection": "later_missed_neither"
+    }
+  ],
+  "cohorts": {
+    "test": {
+      "classes": {
+        "blue": 213,
+        "neither": 87,
+        "red": 224
+      },
+      "matches": 138,
+      "metrics": {
+        "accuracy": 0.6335877862595419,
+        "balanced_accuracy": 0.6752543517811852,
+        "class_counts": {
+          "blue": 213,
+          "neither": 87,
+          "red": 224
+        },
+        "confusion_matrix": [
+          [
+            132,
+            50,
+            31
+          ],
+          [
+            57,
+            127,
+            40
+          ],
+          [
+            9,
+            5,
+            73
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "log_loss": 0.8418481601599594,
+        "macro_f1": 0.6333287206682626,
+        "n": 524,
+        "per_class": {
+          "accuracy": 0.6335877862595419,
+          "blue": {
+            "f1-score": 0.6423357664233577,
+            "precision": 0.6666666666666666,
+            "recall": 0.6197183098591549,
+            "support": 213.0
+          },
+          "macro avg": {
+            "f1-score": 0.6333287206682626,
+            "precision": 0.6238044363044363,
+            "recall": 0.6752543517811852,
+            "support": 524.0
+          },
+          "neither": {
+            "f1-score": 0.6320346320346321,
+            "precision": 0.5069444444444444,
+            "recall": 0.8390804597701149,
+            "support": 87.0
+          },
+          "red": {
+            "f1-score": 0.625615763546798,
+            "precision": 0.6978021978021978,
+            "recall": 0.5669642857142857,
+            "support": 224.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6334779814306697,
+            "precision": 0.6534577461342728,
+            "recall": 0.6335877862595419,
+            "support": 524.0
+          }
+        }
+      },
+      "opportunities": 524,
+      "time_ms": [
+        1796431106320,
+        1796599898983
+      ]
+    },
+    "train": {
+      "classes": {
+        "blue": 1123,
+        "neither": 563,
+        "red": 1342
+      },
+      "matches": 798,
+      "metrics": {
+        "accuracy": 0.6387054161162483,
+        "balanced_accuracy": 0.6704170676679536,
+        "class_counts": {
+          "blue": 1123,
+          "neither": 563,
+          "red": 1342
+        },
+        "confusion_matrix": [
+          [
+            695,
+            267,
+            161
+          ],
+          [
+            329,
+            784,
+            229
+          ],
+          [
+            49,
+            59,
+            455
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6395846099838992,
+        "n": 3028,
+        "per_class": {
+          "accuracy": 0.6387054161162483,
+          "blue": {
+            "f1-score": 0.6329690346083788,
+            "precision": 0.6477166821994408,
+            "recall": 0.6188780053428317,
+            "support": 1123.0
+          },
+          "macro avg": {
+            "f1-score": 0.6395846099838992,
+            "precision": 0.6308281756557618,
+            "recall": 0.6704170676679536,
+            "support": 3028.0
+          },
+          "neither": {
+            "f1-score": 0.6463068181818182,
+            "precision": 0.5384615384615384,
+            "recall": 0.8081705150976909,
+            "support": 563.0
+          },
+          "red": {
+            "f1-score": 0.6394779771615008,
+            "precision": 0.7063063063063063,
+            "recall": 0.5842026825633383,
+            "support": 1342.0
+          },
+          "weighted avg": {
+            "f1-score": 0.638333688854791,
+            "precision": 0.6533694660921008,
+            "recall": 0.6387054161162483,
+            "support": 3028.0
+          }
+        }
+      },
+      "opportunities": 3028,
+      "time_ms": [
+        1795047317455,
+        1796066520158
+      ]
+    },
+    "validation": {
+      "classes": {
+        "blue": 388,
+        "neither": 195,
+        "red": 449
+      },
+      "matches": 267,
+      "metrics": {
+        "accuracy": 0.6395348837209303,
+        "balanced_accuracy": 0.6666425875458547,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            91,
+            51
+          ],
+          [
+            112,
+            261,
+            76
+          ],
+          [
+            22,
+            20,
+            153
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6402151713785073,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6395348837209303,
+          "blue": {
+            "f1-score": 0.640625,
+            "precision": 0.6473684210526316,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6402151713785073,
+            "precision": 0.6318032985690031,
+            "recall": 0.6666425875458547,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6442105263157895,
+            "precision": 0.5464285714285714,
+            "recall": 0.7846153846153846,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6358099878197321,
+            "precision": 0.7016129032258065,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6392075941498436,
+            "precision": 0.6518960390943602,
+            "recall": 0.6395348837209303,
+            "support": 1032.0
+          }
+        }
+      },
+      "opportunities": 1032,
+      "time_ms": [
+        1796066711988,
+        1796253678939
+      ]
+    }
+  },
+  "constant_training_columns": [
+    "blue_jungler_identified",
+    "both_junglers_identified",
+    "red_jungler_identified"
+  ],
+  "models": [
+    {
+      "artifact_sha256": "4321f8f761567e6ae8679fc014459489cd79eac47ee999715f60f0db23c6ff5d",
+      "family": "majority",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_00",
+      "parameters": {},
+      "validation": {
+        "accuracy": 0.43507751937984496,
+        "balanced_accuracy": 0.3333333333333333,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            0,
+            388,
+            0
+          ],
+          [
+            0,
+            449,
+            0
+          ],
+          [
+            0,
+            195,
+            0
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.2021156875984695,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.43507751937984496,
+          "blue": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.2021156875984695,
+            "precision": 0.14502583979328165,
+            "recall": 0.3333333333333333,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6063470627954085,
+            "precision": 0.43507751937984496,
+            "recall": 1.0,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.2638079759642814,
+            "precision": 0.18929244786971938,
+            "recall": 0.43507751937984496,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "089f8d1e92e6bf2b8908e1d4bc64b03500eb36e83a1582bd840f86fc65db9abf",
+      "family": "knn",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_01",
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6450440773506924,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            106,
+            270,
+            73
+          ],
+          [
+            23,
+            27,
+            145
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6250119228122354,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.613941018766756,
+            "precision": 0.6396648044692738,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6250119228122354,
+            "precision": 0.6159766365059015,
+            "recall": 0.6450440773506924,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6331877729257642,
+            "precision": 0.5513307984790875,
+            "recall": 0.7435897435897436,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.627906976744186,
+            "precision": 0.656934306569343,
+            "recall": 0.6013363028953229,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6236540344575241,
+            "precision": 0.6304873580301699,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "24cc93e8978c0322687e45270c3887b55b20546a3cbb6bedf1d11c44df4b06d0",
+      "family": "knn",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_02",
+      "parameters": {
+        "n_neighbors": 31,
+        "weights": "uniform"
+      },
+      "validation": {
+        "accuracy": 0.622093023255814,
+        "balanced_accuracy": 0.6437425783027694,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            214,
+            130,
+            44
+          ],
+          [
+            97,
+            281,
+            71
+          ],
+          [
+            19,
+            29,
+            147
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6238657655221708,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.622093023255814,
+          "blue": {
+            "f1-score": 0.596100278551532,
+            "precision": 0.6484848484848484,
+            "recall": 0.5515463917525774,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6238657655221708,
+            "precision": 0.6160633048037628,
+            "recall": 0.6437425783027694,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6433260393873085,
+            "precision": 0.5610687022900763,
+            "recall": 0.7538461538461538,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6321709786276716,
+            "precision": 0.6386363636363637,
+            "recall": 0.6258351893095768,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6207173015138994,
+            "precision": 0.6276824083637726,
+            "recall": 0.622093023255814,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "9cbc6bcb0b06553ec254f25d483f75d5cf1a823e251acde86982d7ba1477a826",
+      "family": "logistic",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_03",
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.624031007751938,
+        "balanced_accuracy": 0.6514297247817327,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            234,
+            105,
+            49
+          ],
+          [
+            112,
+            259,
+            78
+          ],
+          [
+            20,
+            24,
+            151
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6260147992994999,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.624031007751938,
+          "blue": {
+            "f1-score": 0.6206896551724138,
+            "precision": 0.639344262295082,
+            "recall": 0.6030927835051546,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6260147992994999,
+            "precision": 0.6166785010389525,
+            "recall": 0.6514297247817327,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.638477801268499,
+            "precision": 0.5431654676258992,
+            "recall": 0.7743589743589744,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6188769414575866,
+            "precision": 0.6675257731958762,
+            "recall": 0.576837416481069,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6232621164425487,
+            "precision": 0.6334320853900103,
+            "recall": 0.624031007751938,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "4be3d0db0715b696d74886e9d53fc2a3b4d91e805af7218195a1e5588a3950e3",
+      "family": "logistic",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_04",
+      "parameters": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "validation": {
+        "accuracy": 0.6395348837209303,
+        "balanced_accuracy": 0.6666425875458547,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            246,
+            91,
+            51
+          ],
+          [
+            112,
+            261,
+            76
+          ],
+          [
+            22,
+            20,
+            153
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6402151713785073,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6395348837209303,
+          "blue": {
+            "f1-score": 0.640625,
+            "precision": 0.6473684210526316,
+            "recall": 0.634020618556701,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6402151713785073,
+            "precision": 0.6318032985690031,
+            "recall": 0.6666425875458547,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.6442105263157895,
+            "precision": 0.5464285714285714,
+            "recall": 0.7846153846153846,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6358099878197321,
+            "precision": 0.7016129032258065,
+            "recall": 0.5812917594654788,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6392075941498436,
+            "precision": 0.6518960390943602,
+            "recall": 0.6395348837209303,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "daa84ba571ce56faa0f003c4a2d74d40b8109548ab3c1bd03e675619006514ff",
+      "family": "forest",
+      "feature_set": "economy_context_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_xp",
+        "relative_gold_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_05",
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6298449612403101,
+        "balanced_accuracy": 0.6528663180983343,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            233,
+            110,
+            45
+          ],
+          [
+            109,
+            269,
+            71
+          ],
+          [
+            20,
+            27,
+            148
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6318177579023813,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6298449612403101,
+          "blue": {
+            "f1-score": 0.6213333333333333,
+            "precision": 0.643646408839779,
+            "recall": 0.6005154639175257,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6318177579023813,
+            "precision": 0.6222713486001731,
+            "recall": 0.6528663180983343,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.644880174291939,
+            "precision": 0.5606060606060606,
+            "recall": 0.7589743589743589,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6292397660818714,
+            "precision": 0.6625615763546798,
+            "recall": 0.5991091314031181,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6292225022199822,
+            "precision": 0.6361852095264218,
+            "recall": 0.6298449612403101,
+            "support": 1032.0
+          }
+        }
+      }
+    },
+    {
+      "artifact_sha256": "a093a4fda26b1df617aeb3a080512020ece993d87027f018821eb7297b6cdf50",
+      "family": "forest",
+      "feature_set": "setup_jungler",
+      "features": [
+        "blue_gold",
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "blue_snapshot_alive",
+        "blue_xp",
+        "both_junglers_identified",
+        "game_minutes",
+        "gold_diff",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_gold",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "red_snapshot_alive",
+        "red_xp",
+        "relative_gold_diff",
+        "snapshot_alive_diff",
+        "spawn_index",
+        "xp_diff"
+      ],
+      "id": "model_06",
+      "parameters": {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 10,
+        "n_estimators": 300
+      },
+      "validation": {
+        "accuracy": 0.6201550387596899,
+        "balanced_accuracy": 0.645942560209086,
+        "class_counts": {
+          "blue": 388,
+          "neither": 195,
+          "red": 449
+        },
+        "confusion_matrix": [
+          [
+            229,
+            114,
+            45
+          ],
+          [
+            114,
+            262,
+            73
+          ],
+          [
+            21,
+            25,
+            149
+          ]
+        ],
+        "label_order": [
+          "blue",
+          "red",
+          "neither"
+        ],
+        "macro_f1": 0.6235115954828095,
+        "n": 1032,
+        "per_class": {
+          "accuracy": 0.6201550387596899,
+          "blue": {
+            "f1-score": 0.6090425531914894,
+            "precision": 0.6291208791208791,
+            "recall": 0.5902061855670103,
+            "support": 388.0
+          },
+          "macro avg": {
+            "f1-score": 0.6235115954828095,
+            "precision": 0.6135132990396517,
+            "recall": 0.645942560209086,
+            "support": 1032.0
+          },
+          "neither": {
+            "f1-score": 0.645021645021645,
+            "precision": 0.5580524344569289,
+            "recall": 0.764102564102564,
+            "support": 195.0
+          },
+          "red": {
+            "f1-score": 0.6164705882352941,
+            "precision": 0.6533665835411472,
+            "recall": 0.5835189309576837,
+            "support": 449.0
+          },
+          "weighted avg": {
+            "f1-score": 0.6190726991619823,
+            "precision": 0.6262410095232338,
+            "recall": 0.6201550387596899,
+            "support": 1032.0
+          }
+        }
+      }
+    }
+  ],
+  "permutation_repeats": 30,
+  "permutation_seed": 441,
+  "sampling_rank_slices": [
+    {
+      "balanced_accuracy": 0.6706349206349206,
+      "class_counts": {
+        "blue": 21,
+        "neither": 8,
+        "red": 8
+      },
+      "class_recall": {
+        "blue": 0.7619047619047619,
+        "neither": 0.75,
+        "red": 0.5
+      },
+      "matches": 11,
+      "opportunities": 37,
+      "tier": "IRON"
+    },
+    {
+      "balanced_accuracy": 0.6222222222222222,
+      "class_counts": {
+        "blue": 21,
+        "neither": 14,
+        "red": 30
+      },
+      "class_recall": {
+        "blue": 0.6190476190476191,
+        "neither": 0.7142857142857143,
+        "red": 0.5333333333333333
+      },
+      "matches": 17,
+      "opportunities": 65,
+      "tier": "BRONZE"
+    },
+    {
+      "balanced_accuracy": 0.7777777777777778,
+      "class_counts": {
+        "blue": 16,
+        "neither": 3,
+        "red": 6
+      },
+      "class_recall": {
+        "blue": 0.5,
+        "neither": 1.0,
+        "red": 0.8333333333333334
+      },
+      "matches": 6,
+      "opportunities": 25,
+      "tier": "SILVER"
+    },
+    {
+      "balanced_accuracy": 0.6160130718954248,
+      "class_counts": {
+        "blue": 17,
+        "neither": 8,
+        "red": 9
+      },
+      "class_recall": {
+        "blue": 0.7647058823529411,
+        "neither": 0.75,
+        "red": 0.3333333333333333
+      },
+      "matches": 9,
+      "opportunities": 34,
+      "tier": "GOLD"
+    },
+    {
+      "balanced_accuracy": 0.6865800865800865,
+      "class_counts": {
+        "blue": 35,
+        "neither": 8,
+        "red": 33
+      },
+      "class_recall": {
+        "blue": 0.5142857142857142,
+        "neither": 1.0,
+        "red": 0.5454545454545454
+      },
+      "matches": 18,
+      "opportunities": 76,
+      "tier": "PLATINUM"
+    },
+    {
+      "balanced_accuracy": 0.6479700854700855,
+      "class_counts": {
+        "blue": 33,
+        "neither": 16,
+        "red": 39
+      },
+      "class_recall": {
+        "blue": 0.6666666666666666,
+        "neither": 0.6875,
+        "red": 0.5897435897435898
+      },
+      "matches": 22,
+      "opportunities": 88,
+      "tier": "EMERALD"
+    },
+    {
+      "n": 0,
+      "tier": "DIAMOND"
+    },
+    {
+      "balanced_accuracy": 0.7047619047619048,
+      "class_counts": {
+        "blue": 7,
+        "neither": 2,
+        "red": 5
+      },
+      "class_recall": {
+        "blue": 0.7142857142857143,
+        "neither": 1.0,
+        "red": 0.4
+      },
+      "matches": 4,
+      "opportunities": 14,
+      "tier": "MASTER"
+    },
+    {
+      "balanced_accuracy": 0.759131545338442,
+      "class_counts": {
+        "blue": 29,
+        "neither": 10,
+        "red": 45
+      },
+      "class_recall": {
+        "blue": 0.6551724137931034,
+        "neither": 1.0,
+        "red": 0.6222222222222222
+      },
+      "matches": 23,
+      "opportunities": 84,
+      "tier": "GRANDMASTER"
+    },
+    {
+      "balanced_accuracy": 0.6883384932920537,
+      "class_counts": {
+        "blue": 34,
+        "neither": 19,
+        "red": 51
+      },
+      "class_recall": {
+        "blue": 0.5294117647058824,
+        "neither": 0.9473684210526315,
+        "red": 0.5882352941176471
+      },
+      "matches": 29,
+      "opportunities": 104,
+      "tier": "CHALLENGER"
+    }
+  ],
+  "validation_grouped_permutation": {
+    "availability": {
+      "columns": [
+        "blue_snapshot_alive",
+        "red_snapshot_alive",
+        "snapshot_alive_diff"
+      ],
+      "mean_drop": 0.011672969692164577,
+      "shuffle_sd": 0.0036316443183682105
+    },
+    "context": {
+      "columns": [
+        "blue_prior_dragons",
+        "blue_prior_kills",
+        "blue_prior_towers",
+        "game_minutes",
+        "prior_dragons_diff",
+        "prior_kills_diff",
+        "prior_towers_diff",
+        "red_prior_dragons",
+        "red_prior_kills",
+        "red_prior_towers",
+        "spawn_index"
+      ],
+      "mean_drop": 0.06335921299149995,
+      "shuffle_sd": 0.008785553226405474
+    },
+    "economy": {
+      "columns": [
+        "blue_gold",
+        "blue_xp",
+        "gold_diff",
+        "red_gold",
+        "red_xp",
+        "relative_gold_diff",
+        "xp_diff"
+      ],
+      "mean_drop": 0.08051253399679442,
+      "shuffle_sd": 0.008915494716016195
+    },
+    "jungler": {
+      "columns": [
+        "blue_jungler_identified",
+        "blue_jungler_level",
+        "blue_jungler_xp",
+        "both_junglers_identified",
+        "jungler_level_diff",
+        "jungler_xp_diff",
+        "red_jungler_identified",
+        "red_jungler_level",
+        "red_jungler_xp"
+      ],
+      "mean_drop": 0.25446179240108463,
+      "shuffle_sd": 0.01406707152905261
+    },
+    "positioning": {
+      "columns": [
+        "blue_mean_pit_distance",
+        "blue_min_pit_distance",
+        "blue_near_pit_count",
+        "blue_nearest_two_mean",
+        "mean_pit_distance_diff",
+        "min_pit_distance_diff",
+        "near_pit_count_diff",
+        "nearest_two_mean_diff",
+        "red_mean_pit_distance",
+        "red_min_pit_distance",
+        "red_near_pit_count",
+        "red_nearest_two_mean"
+      ],
+      "mean_drop": 0.01560019906976477,
+      "shuffle_sd": 0.004240767317881323
+    }
+  }
+}

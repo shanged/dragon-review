@@ -1,0 +1,18 @@
+{
+  "limitation": "Both runs selected using this validation cohort; this interval does not account for model selection. Not final test evidence.",
+  "new_run": "artifacts/expanded-jungler-development-v1",
+  "reference_run": "artifacts/expanded-development-v1",
+  "same_examples_and_cohorts": true,
+  "scope": "validation_only_exploratory",
+  "selected_minus_previous_selected": {
+    "difference": 0.01563838812363605,
+    "interpretation": "interval excludes zero",
+    "interval_95": [
+      0.0005700388129447898,
+      0.03134173210485786
+    ],
+    "missing_class_replicates": 0,
+    "replicates": 2000,
+    "valid_replicates": 2000
+  }
+}

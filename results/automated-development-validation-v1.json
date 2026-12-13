@@ -1,0 +1,32 @@
+{
+  "audit_source_sha256": "220b9a52d77603f1027a2df2851f7895b5ae68f4b0daf7b149716b4507646222",
+  "checks": [
+    "independent spawn sequence and 120-second labels",
+    "snapshot cutoff/freshness",
+    "full-horizon exclusions",
+    "team credit",
+    "source integrity",
+    "finite values",
+    "team gold/XP and differences",
+    "Smite-user XP/level and differences"
+  ],
+  "created_at": "2026-12-04T08:06:35.741188+00:00",
+  "dataset_file_sha256": "94368b7d30e05eb552888bdd642b35713b13a0eb373d90e3135f637e51e2592d",
+  "dataset_path": "data/processed/expanded-16.23-jungler-v1.json",
+  "dataset_sha256": "a09f86ef11f8d8b75261cbae7d5a2f268b74cb410c495759ffe455355a372ac1",
+  "errors": [],
+  "evidence_sha256": "fbf8173e2f24ab6436e3db39bd11b2be02dadd6c3eabbc92c2f27a52029b8b25",
+  "human_review_completed": false,
+  "limitations": [
+    "Agreement validates consistency, not independently observed spawn times.",
+    "Patch-specific spawn timings remain inferred using documented rules.",
+    "No human/replay verification is claimed. Existing coverage traces are agent-reviewed."
+  ],
+  "matches_checked": 1067,
+  "model_rows_checked": 4060,
+  "opportunities_checked": 4373,
+  "passed": true,
+  "replay_verified": false,
+  "scope": "development_only",
+  "validation_mode": "automated_raw_event_crosscheck"
+}

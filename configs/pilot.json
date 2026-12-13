@@ -1,0 +1,33 @@
+{
+  "platform": "na1",
+  "routing": "americas",
+  "queue_id": 420,
+  "map_id": 11,
+  "target_matches": 150,
+  "matches_per_seed": 30,
+  "start_time": null,
+  "end_time": null,
+  "minimum_request_interval_seconds": 1.3,
+  "seed_sampling": {
+    "tiers": ["BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND"],
+    "division": "II",
+    "page": 1,
+    "per_tier": 3,
+    "random_seed": 441
+  },
+  "feature_groups": ["economy", "context", "positioning", "availability"],
+  "rules": {
+    "version": "sr-elemental-v1-provisional",
+    "first_spawn_ms": 300000,
+    "respawn_ms": 300000,
+    "soul_dragon_count": 4,
+    "horizon_ms": 120000,
+    "max_snapshot_age_ms": 60000,
+    "pit_x": 9866,
+    "pit_y": 4414,
+    "near_pit_radius": 2500,
+    "allowed_patch_prefixes": [],
+    "verified": false,
+    "verification_note": "Confirm actual gameVersion prefixes, patch rules and pit coordinates against pilot matches before enabling real-data builds. Historical base: Riot patch 9.23. 26.1 says other epic spawn times unchanged; this is not verification of every later patch."
+  }
+}

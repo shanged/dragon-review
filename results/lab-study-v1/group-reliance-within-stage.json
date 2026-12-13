@@ -1,0 +1,29 @@
+{
+  "groups": {
+    "availability": {
+      "mean_drop": 0.009818359632953222,
+      "shuffle_sd": 0.0035801046544814857
+    },
+    "context": {
+      "mean_drop": 0.03121255937112469,
+      "shuffle_sd": 0.007371593223773973
+    },
+    "economy": {
+      "mean_drop": 0.06990563712431311,
+      "shuffle_sd": 0.007967449461764206
+    },
+    "jungler": {
+      "mean_drop": 0.01716251895470307,
+      "shuffle_sd": 0.005009935377184395
+    },
+    "positioning": {
+      "mean_drop": 0.01526650961925214,
+      "shuffle_sd": 0.00439671416312438
+    }
+  },
+  "limitation": "Still breaks correlations across groups; measures fixed-model sensitivity, not causal importance or the gain from adding a feature.",
+  "repeats": 30,
+  "scope": "validation_only_exploratory",
+  "seed": 441,
+  "strata": "five-minute game-time bands"
+}

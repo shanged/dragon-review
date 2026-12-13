@@ -1,0 +1,71 @@
+{
+  "dataset_sha256": "a09f86ef11f8d8b75261cbae7d5a2f268b74cb410c495759ffe455355a372ac1",
+  "example": {
+    "match_id": "NA1_5689420805",
+    "prediction": {
+      "prediction": "neither",
+      "probabilities": {
+        "blue": 0.13299190560848392,
+        "neither": 0.735332466780472,
+        "red": 0.131675627611044
+      },
+      "synthetic_model": false
+    },
+    "spawn_index": 1
+  },
+  "example_selection": "Earliest validation match, first eligible opportunity; not selected by correctness",
+  "scope": "development_only",
+  "scores": [
+    {
+      "balanced_accuracy": 0.4529576990486686,
+      "macro_f1": 0.40488600194669955,
+      "name": "Gold-lead heuristic"
+    },
+    {
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.2021156875984695,
+      "name": "majority / economy_context_jungler"
+    },
+    {
+      "balanced_accuracy": 0.6450440773506924,
+      "macro_f1": 0.6250119228122354,
+      "name": "knn / economy_context_jungler"
+    },
+    {
+      "balanced_accuracy": 0.6437425783027694,
+      "macro_f1": 0.6238657655221708,
+      "name": "knn / setup_jungler"
+    },
+    {
+      "balanced_accuracy": 0.6514297247817327,
+      "macro_f1": 0.6260147992994999,
+      "name": "logistic / economy_context_jungler"
+    },
+    {
+      "balanced_accuracy": 0.6666425875458547,
+      "macro_f1": 0.6402151713785073,
+      "name": "logistic / setup_jungler"
+    },
+    {
+      "balanced_accuracy": 0.6528663180983343,
+      "macro_f1": 0.6318177579023813,
+      "name": "forest / economy_context_jungler"
+    },
+    {
+      "balanced_accuracy": 0.645942560209086,
+      "macro_f1": 0.6235115954828095,
+      "name": "forest / setup_jungler"
+    }
+  ],
+  "selected_id": "model_04",
+  "split_sha256": "9baef5d341308dcbb4b4734636f88d6fe61bc0dbb5842e6819f78def0a21b308",
+  "train_examples": 3028,
+  "train_matches": 798,
+  "validation_class_counts": {
+    "blue": 388,
+    "neither": 195,
+    "red": 449
+  },
+  "validation_examples": 1032,
+  "validation_matches": 267
+}

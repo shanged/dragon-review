@@ -8,7 +8,7 @@ actual outcomes and saved model comparisons. It runs offline on cached data.
 
 ## Data download and setup
 
-**Data download: the public Google Drive link will be added here before submission.**
+**[Download the data from Google Drive](https://drive.google.com/drive/folders/1aHfdr4gtusT0WLCqWeAaHFNgn9YdIP0C)**
 
 The data is distributed separately because it is approximately 2.42 GB. Download
 the complete data folder and place its `data` directory directly in the repository
